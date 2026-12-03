@@ -1,0 +1,1001 @@
+request_id,employee_id,employee_name,department,office_location,leave_type,request_date,start_date,end_date,leave_days,reason,status,balance_before,balance_after,decision_date,manager_remark
+LR0001,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2024-12-21,2025-01-01,2025-01-01,1,Personal work,Approved,12,11,2024-12-23,Manager approved
+LR0002,EMP071,Raj Sharma,Customer Support,Kolkata,Earned Leave,2024-12-25,2025-01-01,2025-01-03,3,Vacation,Approved,15,12,2024-12-26,Manager approved
+LR0003,EMP056,Raj Roy,Finance,Kolkata,Sick Leave,2025-01-01,2025-01-02,2025-01-06,3,Recovery,Approved,10,7,2025-01-02,Manager approved
+LR0004,EMP066,Nisha Bose,Finance,Hyderabad,Sick Leave,2024-12-31,2025-01-02,2025-01-03,2,Recovery,Approved,10,8,2025-01-01,Manager approved
+LR0005,EMP055,Karan Patel,Data Analytics,Kolkata,Sick Leave,2025-01-02,2025-01-02,2025-01-02,1,Medical appointment,Approved,10,9,2025-01-02,Manager approved
+LR0006,EMP089,Isha Sharma,Sales,Mumbai,Earned Leave,2024-12-24,2025-01-06,2025-01-08,3,Planned break,Approved,15,12,2024-12-25,Manager approved
+LR0007,EMP064,Aditya Patel,Data Analytics,Kolkata,Sick Leave,2025-01-04,2025-01-06,2025-01-06,1,Recovery,Approved,10,9,2025-01-04,Manager approved
+LR0008,EMP014,Priya Das,Finance,Mumbai,Sick Leave,2025-01-06,2025-01-08,2025-01-09,2,Medical appointment,Cancelled,10,10,2025-01-07,Withdrawn by employee
+LR0009,EMP086,Sneha Bose,Customer Support,Bengaluru,Earned Leave,2025-01-05,2025-01-10,2025-01-13,2,Vacation,Cancelled,15,15,2025-01-05,Withdrawn by employee
+LR0010,EMP046,Aman Mehta,Operations,Kolkata,Sick Leave,2025-01-10,2025-01-10,2025-01-10,1,Illness,Approved,10,9,2025-01-11,Manager approved
+LR0011,EMP014,Priya Das,Finance,Mumbai,Sick Leave,2025-01-13,2025-01-13,2025-01-14,2,Recovery,Approved,10,8,2025-01-14,Manager approved
+LR0012,EMP050,Meera Rao,Marketing,Mumbai,Casual Leave,2025-01-08,2025-01-13,2025-01-13,1,Family event,Approved,12,11,2025-01-08,Manager approved
+LR0013,EMP016,Aarav Mehta,Sales,Kolkata,Sick Leave,2025-01-12,2025-01-13,2025-01-14,2,Illness,Approved,10,8,2025-01-12,Manager approved
+LR0014,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2025-01-08,2025-01-13,2025-01-13,1,Personal work,Pending,12,12,,Awaiting manager review
+LR0015,EMP041,Nisha Sharma,Operations,Kolkata,Sick Leave,2025-01-13,2025-01-13,2025-01-14,2,Recovery,Approved,10,8,2025-01-15,Manager approved
+LR0016,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2025-01-04,2025-01-17,2025-01-17,1,Personal work,Approved,12,11,2025-01-06,Manager approved
+LR0017,EMP096,Raj Bose,Operations,Kolkata,Casual Leave,2025-01-09,2025-01-17,2025-01-17,1,Personal work,Approved,12,11,2025-01-10,Manager approved
+LR0018,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2025-01-06,2025-01-17,2025-01-17,1,Personal appointment,Approved,12,11,2025-01-08,Manager approved
+LR0019,EMP056,Raj Roy,Finance,Kolkata,Sick Leave,2025-01-20,2025-01-20,2025-01-20,1,Illness,Rejected,7,7,2025-01-21,Team coverage unavailable
+LR0020,EMP011,Aditi Sen,Finance,Kolkata,Casual Leave,2025-01-09,2025-01-20,2025-01-22,3,Personal appointment,Approved,12,9,2025-01-10,Manager approved
+LR0021,EMP052,Raj Singh,Finance,Kolkata,Casual Leave,2025-01-14,2025-01-20,2025-01-21,2,Personal work,Pending,12,12,,Awaiting manager review
+LR0022,EMP090,Aditi Mehta,IT,Bengaluru,Earned Leave,2025-01-13,2025-01-21,2025-01-23,3,Family visit,Approved,15,12,2025-01-13,Manager approved
+LR0023,EMP026,Sneha Singh,Operations,Mumbai,Sick Leave,2025-01-19,2025-01-21,2025-01-21,1,Recovery,Approved,10,9,2025-01-21,Manager approved
+LR0024,EMP048,Vivaan Das,Data Analytics,Hyderabad,Casual Leave,2025-01-18,2025-01-21,2025-01-23,3,Family event,Approved,12,9,2025-01-19,Manager approved
+LR0025,EMP040,Aman Singh,Marketing,Kolkata,Casual Leave,2025-01-17,2025-01-23,2025-01-27,3,Personal work,Pending,12,12,,Awaiting manager review
+LR0026,EMP010,Aditya Singh,IT,Mumbai,Earned Leave,2025-01-11,2025-01-23,2025-01-23,1,Vacation,Approved,15,14,2025-01-13,Manager approved
+LR0027,EMP053,Aditya Sharma,Customer Support,Bengaluru,Casual Leave,2025-01-19,2025-01-27,2025-01-30,4,Personal appointment,Approved,12,8,2025-01-20,Manager approved
+LR0028,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2025-01-26,2025-01-27,2025-01-31,5,Medical appointment,Approved,10,5,2025-01-26,Manager approved
+LR0029,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2025-01-18,2025-01-29,2025-01-29,1,Family event,Rejected,12,12,2025-01-20,Team coverage unavailable
+LR0030,EMP063,Kavya Sharma,Marketing,Kolkata,Casual Leave,2025-01-19,2025-01-30,2025-01-31,2,Personal appointment,Approved,12,10,2025-01-20,Manager approved
+LR0031,EMP035,Kavya Patel,Customer Support,Hyderabad,Casual Leave,2025-01-17,2025-01-30,2025-01-31,2,Personal work,Approved,12,10,2025-01-17,Manager approved
+LR0032,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Casual Leave,2025-01-26,2025-01-30,2025-02-03,3,Personal work,Approved,12,9,2025-01-28,Manager approved
+LR0033,EMP064,Aditya Patel,Data Analytics,Kolkata,Casual Leave,2025-01-28,2025-01-31,2025-01-31,1,Personal appointment,Approved,12,11,2025-01-30,Manager approved
+LR0034,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Casual Leave,2025-01-21,2025-02-03,2025-02-03,1,Personal work,Approved,9,8,2025-01-22,Manager approved
+LR0035,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2025-01-30,2025-02-03,2025-02-04,2,Personal work,Approved,12,10,2025-02-01,Manager approved
+LR0036,EMP057,Sai Bose,Customer Support,Bengaluru,Sick Leave,2025-02-03,2025-02-04,2025-02-05,2,Illness,Approved,10,8,2025-02-05,Manager approved
+LR0037,EMP077,Aman Roy,Human Resources,Kolkata,Casual Leave,2025-01-22,2025-02-04,2025-02-05,2,Family event,Approved,12,10,2025-01-24,Manager approved
+LR0038,EMP092,Nisha Mehta,Finance,Kolkata,Sick Leave,2025-02-04,2025-02-05,2025-02-10,4,Illness,Approved,10,6,2025-02-04,Manager approved
+LR0039,EMP070,Raj Gupta,Human Resources,Hyderabad,Sick Leave,2025-02-06,2025-02-06,2025-02-06,1,Recovery,Rejected,10,10,2025-02-06,Team coverage unavailable
+LR0040,EMP023,Nisha Rao,Sales,Hyderabad,Earned Leave,2025-01-26,2025-02-07,2025-02-07,1,Family visit,Rejected,15,15,2025-01-27,Team coverage unavailable
+LR0041,EMP006,Rahul Roy,Sales,Hyderabad,Casual Leave,2025-02-01,2025-02-10,2025-02-11,2,Family event,Approved,12,10,2025-02-02,Manager approved
+LR0042,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2025-02-02,2025-02-10,2025-02-12,3,Personal work,Approved,12,9,2025-02-02,Manager approved
+LR0043,EMP068,Raj Sen,Data Analytics,Mumbai,Sick Leave,2025-02-08,2025-02-10,2025-02-12,3,Recovery,Approved,10,7,2025-02-10,Manager approved
+LR0044,EMP095,Raj Mehta,Sales,Hyderabad,Earned Leave,2025-02-06,2025-02-10,2025-02-10,1,Planned break,Approved,15,14,2025-02-06,Manager approved
+LR0045,EMP038,Arjun Bose,Data Analytics,Mumbai,Casual Leave,2025-01-27,2025-02-10,2025-02-11,2,Family event,Rejected,12,12,2025-01-29,Team coverage unavailable
+LR0046,EMP001,Sneha Sen,Customer Support,Bengaluru,Sick Leave,2025-02-10,2025-02-10,2025-02-11,2,Recovery,Approved,10,8,2025-02-11,Manager approved
+LR0047,EMP023,Nisha Rao,Sales,Hyderabad,Earned Leave,2025-01-29,2025-02-10,2025-02-10,1,Family visit,Approved,15,14,2025-01-30,Manager approved
+LR0048,EMP084,Riya Bose,Finance,Hyderabad,Sick Leave,2025-02-10,2025-02-11,2025-02-14,4,Illness,Rejected,10,10,2025-02-11,Team coverage unavailable
+LR0049,EMP065,Priya Rao,Human Resources,Kolkata,Casual Leave,2025-02-06,2025-02-11,2025-02-11,1,Personal appointment,Approved,12,11,2025-02-08,Manager approved
+LR0050,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Casual Leave,2025-02-03,2025-02-12,2025-02-12,1,Personal work,Rejected,8,8,2025-02-04,Team coverage unavailable
+LR0051,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2025-01-30,2025-02-12,2025-02-14,3,Personal work,Approved,11,8,2025-02-01,Manager approved
+LR0052,EMP026,Sneha Singh,Operations,Mumbai,Casual Leave,2025-01-30,2025-02-12,2025-02-12,1,Personal appointment,Approved,12,11,2025-02-01,Manager approved
+LR0053,EMP058,Vivaan Rao,Finance,Hyderabad,Sick Leave,2025-02-11,2025-02-13,2025-02-18,4,Illness,Approved,10,6,2025-02-11,Manager approved
+LR0054,EMP057,Sai Bose,Customer Support,Bengaluru,Casual Leave,2025-02-02,2025-02-14,2025-02-17,2,Personal work,Approved,12,10,2025-02-04,Manager approved
+LR0055,EMP036,Aman Rao,Marketing,Bengaluru,Casual Leave,2025-02-13,2025-02-17,2025-02-19,3,Personal work,Approved,12,9,2025-02-15,Manager approved
+LR0056,EMP004,Kavya Bose,Data Analytics,Mumbai,Casual Leave,2025-02-03,2025-02-17,2025-02-17,1,Family event,Approved,12,11,2025-02-05,Manager approved
+LR0057,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2025-02-06,2025-02-17,2025-02-18,2,Personal appointment,Approved,9,7,2025-02-06,Manager approved
+LR0058,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2025-02-05,2025-02-17,2025-02-17,1,Personal appointment,Rejected,12,12,2025-02-05,Team coverage unavailable
+LR0059,EMP014,Priya Das,Finance,Mumbai,Earned Leave,2025-02-12,2025-02-17,2025-02-18,2,Planned break,Approved,15,13,2025-02-12,Manager approved
+LR0060,EMP054,Riya Das,Customer Support,Mumbai,Earned Leave,2025-02-06,2025-02-17,2025-02-19,3,Planned break,Approved,15,12,2025-02-06,Manager approved
+LR0061,EMP001,Sneha Sen,Customer Support,Bengaluru,Casual Leave,2025-02-12,2025-02-19,2025-02-20,2,Family event,Approved,12,10,2025-02-12,Manager approved
+LR0062,EMP088,Arjun Gupta,Operations,Hyderabad,Earned Leave,2025-02-14,2025-02-20,2025-02-21,2,Family visit,Approved,15,13,2025-02-15,Manager approved
+LR0063,EMP031,Priya Sharma,Finance,Mumbai,Sick Leave,2025-02-19,2025-02-20,2025-02-25,4,Recovery,Approved,10,6,2025-02-19,Manager approved
+LR0064,EMP013,Aditya Roy,IT,Mumbai,Casual Leave,2025-02-17,2025-02-21,2025-02-21,1,Personal appointment,Approved,12,11,2025-02-17,Manager approved
+LR0065,EMP033,Aarav Das,IT,Mumbai,Casual Leave,2025-02-16,2025-02-24,2025-02-24,1,Family event,Approved,12,11,2025-02-18,Manager approved
+LR0066,EMP052,Raj Singh,Finance,Kolkata,Sick Leave,2025-02-22,2025-02-24,2025-02-24,1,Recovery,Approved,10,9,2025-02-22,Manager approved
+LR0067,EMP061,Karan Gupta,Customer Support,Hyderabad,Earned Leave,2025-02-12,2025-02-24,2025-02-25,2,Family visit,Approved,15,13,2025-02-13,Manager approved
+LR0068,EMP053,Aditya Sharma,Customer Support,Bengaluru,Casual Leave,2025-02-20,2025-02-25,2025-02-25,1,Personal appointment,Approved,8,7,2025-02-20,Manager approved
+LR0069,EMP083,Meera Roy,Marketing,Mumbai,Sick Leave,2025-02-23,2025-02-25,2025-02-27,3,Medical appointment,Approved,10,7,2025-02-24,Manager approved
+LR0070,EMP047,Rahul Rao,Marketing,Bengaluru,Earned Leave,2025-02-17,2025-02-25,2025-02-27,3,Planned break,Approved,15,12,2025-02-18,Manager approved
+LR0071,EMP058,Vivaan Rao,Finance,Hyderabad,Sick Leave,2025-02-25,2025-02-26,2025-02-27,2,Medical appointment,Approved,6,4,2025-02-26,Manager approved
+LR0072,EMP095,Raj Mehta,Sales,Hyderabad,Sick Leave,2025-02-26,2025-02-27,2025-03-04,4,Illness,Approved,10,6,2025-02-28,Manager approved
+LR0073,EMP012,Meera Bose,Finance,Hyderabad,Casual Leave,2025-02-15,2025-02-27,2025-02-27,1,Family event,Approved,12,11,2025-02-15,Manager approved
+LR0074,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Sick Leave,2025-03-01,2025-03-03,2025-03-06,4,Recovery,Approved,10,6,2025-03-03,Manager approved
+LR0075,EMP083,Meera Roy,Marketing,Mumbai,Sick Leave,2025-03-03,2025-03-03,2025-03-05,3,Illness,Approved,7,4,2025-03-05,Manager approved
+LR0076,EMP053,Aditya Sharma,Customer Support,Bengaluru,Earned Leave,2025-02-18,2025-03-03,2025-03-05,3,Planned break,Approved,15,12,2025-02-20,Manager approved
+LR0077,EMP006,Rahul Roy,Sales,Hyderabad,Earned Leave,2025-02-22,2025-03-03,2025-03-03,1,Vacation,Approved,15,14,2025-02-22,Manager approved
+LR0078,EMP036,Aman Rao,Marketing,Bengaluru,Earned Leave,2025-02-20,2025-03-03,2025-03-04,2,Planned break,Approved,15,13,2025-02-21,Manager approved
+LR0079,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2025-02-18,2025-03-03,2025-03-04,2,Family event,Approved,11,9,2025-02-19,Manager approved
+LR0080,EMP026,Sneha Singh,Operations,Mumbai,Casual Leave,2025-02-25,2025-03-03,2025-03-04,2,Personal work,Pending,11,11,,Awaiting manager review
+LR0081,EMP046,Aman Mehta,Operations,Kolkata,Casual Leave,2025-02-18,2025-03-04,2025-03-04,1,Personal appointment,Rejected,12,12,2025-02-19,Team coverage unavailable
+LR0082,EMP004,Kavya Bose,Data Analytics,Mumbai,Earned Leave,2025-02-21,2025-03-04,2025-03-06,3,Family visit,Approved,15,12,2025-02-22,Manager approved
+LR0083,EMP071,Raj Sharma,Customer Support,Kolkata,Earned Leave,2025-02-21,2025-03-04,2025-03-06,3,Vacation,Approved,12,9,2025-02-23,Manager approved
+LR0084,EMP020,Rohan Bose,IT,Mumbai,Sick Leave,2025-03-03,2025-03-05,2025-03-07,3,Recovery,Approved,10,7,2025-03-03,Manager approved
+LR0085,EMP061,Karan Gupta,Customer Support,Hyderabad,Sick Leave,2025-03-04,2025-03-05,2025-03-06,2,Recovery,Approved,10,8,2025-03-06,Manager approved
+LR0086,EMP002,Aditya Mehta,Finance,Hyderabad,Earned Leave,2025-02-20,2025-03-05,2025-03-11,5,Vacation,Pending,15,15,,Awaiting manager review
+LR0087,EMP045,Raj Das,Finance,Kolkata,Sick Leave,2025-03-05,2025-03-07,2025-03-07,1,Medical appointment,Approved,10,9,2025-03-05,Manager approved
+LR0088,EMP047,Rahul Rao,Marketing,Bengaluru,Earned Leave,2025-03-05,2025-03-11,2025-03-12,2,Vacation,Approved,12,10,2025-03-05,Manager approved
+LR0089,EMP048,Vivaan Das,Data Analytics,Hyderabad,Sick Leave,2025-03-11,2025-03-12,2025-03-12,1,Illness,Approved,10,9,2025-03-13,Manager approved
+LR0090,EMP027,Nisha Das,Human Resources,Kolkata,Earned Leave,2025-03-06,2025-03-12,2025-03-13,2,Family visit,Approved,15,13,2025-03-07,Manager approved
+LR0091,EMP089,Isha Sharma,Sales,Mumbai,Earned Leave,2025-03-02,2025-03-12,2025-03-14,3,Vacation,Pending,12,12,,Awaiting manager review
+LR0092,EMP052,Raj Singh,Finance,Kolkata,Earned Leave,2025-03-09,2025-03-12,2025-03-14,3,Family visit,Cancelled,15,15,2025-03-09,Withdrawn by employee
+LR0093,EMP080,Aman Das,IT,Kolkata,Sick Leave,2025-03-12,2025-03-14,2025-03-14,1,Recovery,Cancelled,10,10,2025-03-13,Withdrawn by employee
+LR0094,EMP046,Aman Mehta,Operations,Kolkata,Casual Leave,2025-03-03,2025-03-17,2025-03-18,2,Personal work,Approved,12,10,2025-03-05,Manager approved
+LR0095,EMP074,Aman Bose,Customer Support,Mumbai,Casual Leave,2025-03-12,2025-03-17,2025-03-17,1,Family event,Approved,12,11,2025-03-13,Manager approved
+LR0096,EMP006,Rahul Roy,Sales,Hyderabad,Casual Leave,2025-03-05,2025-03-17,2025-03-19,3,Personal appointment,Approved,10,7,2025-03-07,Manager approved
+LR0097,EMP032,Karan Das,Finance,Hyderabad,Casual Leave,2025-03-10,2025-03-17,2025-03-17,1,Personal appointment,Approved,12,11,2025-03-12,Manager approved
+LR0098,EMP049,Diya Rao,IT,Mumbai,Casual Leave,2025-03-08,2025-03-17,2025-03-18,2,Family event,Approved,12,10,2025-03-09,Manager approved
+LR0099,EMP058,Vivaan Rao,Finance,Hyderabad,Sick Leave,2025-03-16,2025-03-17,2025-03-17,1,Illness,Pending,4,4,,Awaiting manager review
+LR0100,EMP020,Rohan Bose,IT,Mumbai,Sick Leave,2025-03-16,2025-03-18,2025-03-21,4,Medical appointment,Pending,7,7,,Awaiting manager review
+LR0101,EMP008,Arjun Patel,Customer Support,Mumbai,Sick Leave,2025-03-18,2025-03-18,2025-03-18,1,Recovery,Approved,10,9,2025-03-20,Manager approved
+LR0102,EMP066,Nisha Bose,Finance,Hyderabad,Sick Leave,2025-03-17,2025-03-18,2025-03-18,1,Illness,Approved,8,7,2025-03-17,Manager approved
+LR0103,EMP051,Arjun Das,Customer Support,Hyderabad,Casual Leave,2025-03-12,2025-03-20,2025-03-21,2,Personal appointment,Approved,12,10,2025-03-14,Manager approved
+LR0104,EMP062,Riya Rao,Sales,Mumbai,Casual Leave,2025-03-14,2025-03-20,2025-03-25,4,Family event,Approved,12,8,2025-03-16,Manager approved
+LR0105,EMP070,Raj Gupta,Human Resources,Hyderabad,Casual Leave,2025-03-20,2025-03-24,2025-03-24,1,Family event,Approved,12,11,2025-03-21,Manager approved
+LR0106,EMP023,Nisha Rao,Sales,Hyderabad,Sick Leave,2025-03-24,2025-03-24,2025-03-24,1,Recovery,Approved,10,9,2025-03-25,Manager approved
+LR0107,EMP010,Aditya Singh,IT,Mumbai,Casual Leave,2025-03-21,2025-03-24,2025-03-24,1,Personal appointment,Approved,12,11,2025-03-23,Manager approved
+LR0108,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2025-03-12,2025-03-24,2025-03-25,2,Personal work,Approved,12,10,2025-03-14,Manager approved
+LR0109,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2025-03-21,2025-03-24,2025-03-24,1,Personal appointment,Pending,12,12,,Awaiting manager review
+LR0110,EMP033,Aarav Das,IT,Mumbai,Sick Leave,2025-03-25,2025-03-25,2025-03-26,2,Illness,Approved,10,8,2025-03-27,Manager approved
+LR0111,EMP004,Kavya Bose,Data Analytics,Mumbai,Casual Leave,2025-03-16,2025-03-25,2025-03-26,2,Personal work,Approved,11,9,2025-03-18,Manager approved
+LR0112,EMP044,Aditya Gupta,Human Resources,Hyderabad,Sick Leave,2025-03-28,2025-03-28,2025-03-28,1,Recovery,Pending,10,10,,Awaiting manager review
+LR0113,EMP083,Meera Roy,Marketing,Mumbai,Casual Leave,2025-03-15,2025-03-28,2025-03-31,2,Personal appointment,Rejected,12,12,2025-03-15,Team coverage unavailable
+LR0114,EMP096,Raj Bose,Operations,Kolkata,Sick Leave,2025-03-27,2025-03-28,2025-03-31,2,Medical appointment,Approved,10,8,2025-03-28,Manager approved
+LR0115,EMP025,Rohan Sharma,IT,Kolkata,Casual Leave,2025-03-26,2025-03-31,2025-03-31,1,Family event,Approved,12,11,2025-03-28,Manager approved
+LR0116,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2025-03-26,2025-03-31,2025-03-31,1,Personal appointment,Rejected,11,11,2025-03-28,Team coverage unavailable
+LR0117,EMP049,Diya Rao,IT,Mumbai,Sick Leave,2025-03-29,2025-03-31,2025-03-31,1,Illness,Approved,10,9,2025-03-31,Manager approved
+LR0118,EMP028,Ananya Rao,Operations,Bengaluru,Earned Leave,2025-03-18,2025-03-31,2025-03-31,1,Family visit,Approved,15,14,2025-03-20,Manager approved
+LR0119,EMP009,Kavya Mehta,Operations,Hyderabad,Casual Leave,2025-03-19,2025-03-31,2025-03-31,1,Family event,Approved,12,11,2025-03-20,Manager approved
+LR0120,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2025-03-27,2025-04-01,2025-04-01,1,Personal appointment,Approved,12,11,2025-03-29,Manager approved
+LR0121,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Sick Leave,2025-03-31,2025-04-02,2025-04-02,1,Illness,Approved,10,9,2025-04-02,Manager approved
+LR0122,EMP084,Riya Bose,Finance,Hyderabad,Casual Leave,2025-03-29,2025-04-02,2025-04-02,1,Personal work,Approved,12,11,2025-03-31,Manager approved
+LR0123,EMP086,Sneha Bose,Customer Support,Bengaluru,Earned Leave,2025-03-30,2025-04-02,2025-04-04,3,Planned break,Pending,15,15,,Awaiting manager review
+LR0124,EMP016,Aarav Mehta,Sales,Kolkata,Casual Leave,2025-03-23,2025-04-03,2025-04-04,2,Personal appointment,Approved,12,10,2025-03-24,Manager approved
+LR0125,EMP063,Kavya Sharma,Marketing,Kolkata,Sick Leave,2025-04-02,2025-04-04,2025-04-04,1,Recovery,Approved,10,9,2025-04-04,Manager approved
+LR0126,EMP069,Sai Das,Marketing,Mumbai,Sick Leave,2025-04-07,2025-04-07,2025-04-07,1,Recovery,Pending,10,10,,Awaiting manager review
+LR0127,EMP048,Vivaan Das,Data Analytics,Hyderabad,Sick Leave,2025-04-05,2025-04-07,2025-04-09,3,Medical appointment,Approved,9,6,2025-04-06,Manager approved
+LR0128,EMP071,Raj Sharma,Customer Support,Kolkata,Sick Leave,2025-04-07,2025-04-07,2025-04-09,3,Medical appointment,Approved,10,7,2025-04-07,Manager approved
+LR0129,EMP001,Sneha Sen,Customer Support,Bengaluru,Sick Leave,2025-04-06,2025-04-07,2025-04-08,2,Medical appointment,Rejected,8,8,2025-04-07,Team coverage unavailable
+LR0130,EMP036,Aman Rao,Marketing,Bengaluru,Sick Leave,2025-04-05,2025-04-07,2025-04-07,1,Recovery,Rejected,10,10,2025-04-07,Team coverage unavailable
+LR0131,EMP087,Sai Mehta,Sales,Hyderabad,Casual Leave,2025-04-04,2025-04-08,2025-04-10,3,Family event,Approved,12,9,2025-04-05,Manager approved
+LR0132,EMP080,Aman Das,IT,Kolkata,Casual Leave,2025-04-02,2025-04-08,2025-04-09,2,Personal appointment,Pending,12,12,,Awaiting manager review
+LR0133,EMP031,Priya Sharma,Finance,Mumbai,Casual Leave,2025-04-02,2025-04-09,2025-04-10,2,Personal work,Approved,12,10,2025-04-03,Manager approved
+LR0134,EMP056,Raj Roy,Finance,Kolkata,Sick Leave,2025-04-10,2025-04-11,2025-04-14,2,Recovery,Approved,7,5,2025-04-12,Manager approved
+LR0135,EMP088,Arjun Gupta,Operations,Hyderabad,Earned Leave,2025-04-08,2025-04-11,2025-04-11,1,Vacation,Approved,13,12,2025-04-10,Manager approved
+LR0136,EMP037,Sneha Mehta,Customer Support,Bengaluru,Earned Leave,2025-04-11,2025-04-14,2025-04-14,1,Vacation,Approved,15,14,2025-04-13,Manager approved
+LR0137,EMP095,Raj Mehta,Sales,Hyderabad,Earned Leave,2025-04-06,2025-04-14,2025-04-14,1,Vacation,Approved,14,13,2025-04-06,Manager approved
+LR0138,EMP057,Sai Bose,Customer Support,Bengaluru,Sick Leave,2025-04-13,2025-04-14,2025-04-15,2,Medical appointment,Approved,8,6,2025-04-14,Manager approved
+LR0139,EMP076,Sneha Gupta,Sales,Hyderabad,Casual Leave,2025-04-03,2025-04-14,2025-04-14,1,Family event,Approved,12,11,2025-04-05,Manager approved
+LR0140,EMP075,Diya Bose,IT,Hyderabad,Earned Leave,2025-04-07,2025-04-14,2025-04-15,2,Family visit,Cancelled,15,15,2025-04-07,Withdrawn by employee
+LR0141,EMP012,Meera Bose,Finance,Hyderabad,Casual Leave,2025-04-06,2025-04-15,2025-04-15,1,Personal work,Approved,11,10,2025-04-07,Manager approved
+LR0142,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Earned Leave,2025-04-10,2025-04-15,2025-04-15,1,Planned break,Approved,15,14,2025-04-11,Manager approved
+LR0143,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Earned Leave,2025-04-09,2025-04-16,2025-04-17,2,Planned break,Cancelled,15,15,2025-04-10,Withdrawn by employee
+LR0144,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2025-04-02,2025-04-16,2025-04-16,1,Personal appointment,Approved,12,11,2025-04-04,Manager approved
+LR0145,EMP085,Meera Mehta,Human Resources,Kolkata,Earned Leave,2025-04-13,2025-04-17,2025-04-17,1,Family visit,Approved,15,14,2025-04-15,Manager approved
+LR0146,EMP021,Isha Bose,Human Resources,Bengaluru,Casual Leave,2025-04-12,2025-04-17,2025-04-18,2,Personal work,Approved,12,10,2025-04-13,Manager approved
+LR0147,EMP015,Ananya Mehta,Customer Support,Mumbai,Sick Leave,2025-04-20,2025-04-21,2025-04-21,1,Recovery,Rejected,10,10,2025-04-22,Team coverage unavailable
+LR0148,EMP040,Aman Singh,Marketing,Kolkata,Sick Leave,2025-04-19,2025-04-21,2025-04-24,4,Illness,Approved,10,6,2025-04-20,Manager approved
+LR0149,EMP055,Karan Patel,Data Analytics,Kolkata,Sick Leave,2025-04-19,2025-04-21,2025-04-24,4,Illness,Approved,9,5,2025-04-19,Manager approved
+LR0150,EMP002,Aditya Mehta,Finance,Hyderabad,Casual Leave,2025-04-11,2025-04-21,2025-04-23,3,Family event,Pending,12,12,,Awaiting manager review
+LR0151,EMP023,Nisha Rao,Sales,Hyderabad,Earned Leave,2025-04-17,2025-04-21,2025-04-22,2,Vacation,Approved,14,12,2025-04-18,Manager approved
+LR0152,EMP047,Rahul Rao,Marketing,Bengaluru,Casual Leave,2025-04-17,2025-04-21,2025-04-24,4,Personal work,Approved,12,8,2025-04-18,Manager approved
+LR0153,EMP059,Priya Roy,Marketing,Hyderabad,Casual Leave,2025-04-12,2025-04-21,2025-04-21,1,Personal work,Approved,12,11,2025-04-13,Manager approved
+LR0154,EMP056,Raj Roy,Finance,Kolkata,Casual Leave,2025-04-07,2025-04-21,2025-04-21,1,Personal appointment,Cancelled,12,12,2025-04-07,Withdrawn by employee
+LR0155,EMP039,Kavya Das,Finance,Hyderabad,Sick Leave,2025-04-19,2025-04-21,2025-04-21,1,Illness,Approved,10,9,2025-04-19,Manager approved
+LR0156,EMP085,Meera Mehta,Human Resources,Kolkata,Sick Leave,2025-04-19,2025-04-21,2025-04-21,1,Recovery,Pending,10,10,,Awaiting manager review
+LR0157,EMP005,Karan Sharma,Data Analytics,Hyderabad,Sick Leave,2025-04-21,2025-04-22,2025-04-22,1,Recovery,Approved,10,9,2025-04-23,Manager approved
+LR0158,EMP023,Nisha Rao,Sales,Hyderabad,Sick Leave,2025-04-21,2025-04-23,2025-04-23,1,Recovery,Approved,9,8,2025-04-21,Manager approved
+LR0159,EMP019,Rohan Patel,Sales,Mumbai,Earned Leave,2025-04-11,2025-04-24,2025-04-28,3,Vacation,Approved,15,12,2025-04-13,Manager approved
+LR0160,EMP078,Aarav Bose,Operations,Kolkata,Sick Leave,2025-04-28,2025-04-28,2025-04-28,1,Illness,Cancelled,10,10,2025-04-29,Withdrawn by employee
+LR0161,EMP062,Riya Rao,Sales,Mumbai,Earned Leave,2025-04-19,2025-04-28,2025-04-28,1,Family visit,Approved,15,14,2025-04-20,Manager approved
+LR0162,EMP055,Karan Patel,Data Analytics,Kolkata,Sick Leave,2025-04-26,2025-04-28,2025-04-29,2,Illness,Approved,5,3,2025-04-28,Manager approved
+LR0163,EMP090,Aditi Mehta,IT,Bengaluru,Earned Leave,2025-04-14,2025-04-28,2025-04-29,2,Vacation,Approved,12,10,2025-04-16,Manager approved
+LR0164,EMP093,Isha Gupta,Data Analytics,Kolkata,Casual Leave,2025-04-21,2025-04-28,2025-04-29,2,Personal work,Approved,12,10,2025-04-23,Manager approved
+LR0165,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2025-04-20,2025-04-28,2025-04-28,1,Family event,Approved,10,9,2025-04-20,Manager approved
+LR0166,EMP076,Sneha Gupta,Sales,Hyderabad,Casual Leave,2025-04-16,2025-04-28,2025-04-30,3,Family event,Cancelled,11,11,2025-04-17,Withdrawn by employee
+LR0167,EMP011,Aditi Sen,Finance,Kolkata,Earned Leave,2025-04-17,2025-04-29,2025-04-30,2,Vacation,Approved,15,13,2025-04-18,Manager approved
+LR0168,EMP056,Raj Roy,Finance,Kolkata,Sick Leave,2025-04-27,2025-04-29,2025-04-30,2,Illness,Approved,5,3,2025-04-29,Manager approved
+LR0169,EMP089,Isha Sharma,Sales,Mumbai,Casual Leave,2025-04-22,2025-04-29,2025-04-29,1,Personal appointment,Approved,12,11,2025-04-24,Manager approved
+LR0170,EMP072,Rohan Sen,Customer Support,Bengaluru,Casual Leave,2025-04-24,2025-05-01,2025-05-01,1,Personal work,Pending,12,12,,Awaiting manager review
+LR0171,EMP025,Rohan Sharma,IT,Kolkata,Sick Leave,2025-04-30,2025-05-01,2025-05-05,3,Medical appointment,Approved,10,7,2025-05-02,Manager approved
+LR0172,EMP041,Nisha Sharma,Operations,Kolkata,Casual Leave,2025-04-21,2025-05-01,2025-05-01,1,Family event,Approved,12,11,2025-04-22,Manager approved
+LR0173,EMP032,Karan Das,Finance,Hyderabad,Sick Leave,2025-04-30,2025-05-02,2025-05-02,1,Recovery,Approved,10,9,2025-04-30,Manager approved
+LR0174,EMP041,Nisha Sharma,Operations,Kolkata,Earned Leave,2025-04-22,2025-05-02,2025-05-05,2,Vacation,Approved,15,13,2025-04-23,Manager approved
+LR0175,EMP029,Rohan Singh,Marketing,Kolkata,Earned Leave,2025-04-22,2025-05-05,2025-05-07,3,Vacation,Rejected,15,15,2025-04-24,Team coverage unavailable
+LR0176,EMP048,Vivaan Das,Data Analytics,Hyderabad,Sick Leave,2025-05-03,2025-05-05,2025-05-08,4,Medical appointment,Approved,6,2,2025-05-04,Manager approved
+LR0177,EMP025,Rohan Sharma,IT,Kolkata,Earned Leave,2025-04-27,2025-05-05,2025-05-05,1,Vacation,Approved,15,14,2025-04-29,Manager approved
+LR0178,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Casual Leave,2025-04-29,2025-05-06,2025-05-06,1,Personal appointment,Approved,12,11,2025-04-30,Manager approved
+LR0179,EMP043,Raj Rao,Human Resources,Kolkata,Casual Leave,2025-04-23,2025-05-06,2025-05-07,2,Family event,Approved,12,10,2025-04-23,Manager approved
+LR0180,EMP022,Priya Gupta,IT,Kolkata,Casual Leave,2025-04-26,2025-05-07,2025-05-08,2,Family event,Pending,12,12,,Awaiting manager review
+LR0181,EMP076,Sneha Gupta,Sales,Hyderabad,Sick Leave,2025-05-06,2025-05-07,2025-05-08,2,Recovery,Approved,10,8,2025-05-07,Manager approved
+LR0182,EMP038,Arjun Bose,Data Analytics,Mumbai,Sick Leave,2025-05-12,2025-05-12,2025-05-14,3,Recovery,Pending,10,10,,Awaiting manager review
+LR0183,EMP038,Arjun Bose,Data Analytics,Mumbai,Casual Leave,2025-05-06,2025-05-12,2025-05-12,1,Personal appointment,Approved,12,11,2025-05-06,Manager approved
+LR0184,EMP051,Arjun Das,Customer Support,Hyderabad,Sick Leave,2025-05-11,2025-05-13,2025-05-16,4,Medical appointment,Approved,10,6,2025-05-11,Manager approved
+LR0185,EMP026,Sneha Singh,Operations,Mumbai,Casual Leave,2025-05-08,2025-05-14,2025-05-14,1,Personal appointment,Approved,11,10,2025-05-10,Manager approved
+LR0186,EMP094,Meera Das,Finance,Hyderabad,Sick Leave,2025-05-13,2025-05-14,2025-05-15,2,Illness,Approved,10,8,2025-05-13,Manager approved
+LR0187,EMP080,Aman Das,IT,Kolkata,Sick Leave,2025-05-15,2025-05-15,2025-05-15,1,Recovery,Approved,10,9,2025-05-16,Manager approved
+LR0188,EMP026,Sneha Singh,Operations,Mumbai,Sick Leave,2025-05-14,2025-05-16,2025-05-20,3,Recovery,Approved,9,6,2025-05-14,Manager approved
+LR0189,EMP017,Aarav Rao,Finance,Bengaluru,Casual Leave,2025-05-06,2025-05-16,2025-05-19,2,Family event,Approved,12,10,2025-05-07,Manager approved
+LR0190,EMP055,Karan Patel,Data Analytics,Kolkata,Sick Leave,2025-05-14,2025-05-16,2025-05-16,1,Medical appointment,Pending,3,3,,Awaiting manager review
+LR0191,EMP015,Ananya Mehta,Customer Support,Mumbai,Sick Leave,2025-05-16,2025-05-16,2025-05-16,1,Recovery,Cancelled,10,10,2025-05-17,Withdrawn by employee
+LR0192,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Sick Leave,2025-05-18,2025-05-19,2025-05-23,5,Recovery,Approved,9,4,2025-05-18,Manager approved
+LR0193,EMP052,Raj Singh,Finance,Kolkata,Sick Leave,2025-05-19,2025-05-19,2025-05-20,2,Medical appointment,Approved,9,7,2025-05-20,Manager approved
+LR0194,EMP088,Arjun Gupta,Operations,Hyderabad,Casual Leave,2025-05-08,2025-05-19,2025-05-22,4,Family event,Approved,12,8,2025-05-09,Manager approved
+LR0195,EMP029,Rohan Singh,Marketing,Kolkata,Casual Leave,2025-05-08,2025-05-21,2025-05-21,1,Family event,Approved,12,11,2025-05-08,Manager approved
+LR0196,EMP074,Aman Bose,Customer Support,Mumbai,Sick Leave,2025-05-19,2025-05-21,2025-05-21,1,Medical appointment,Approved,10,9,2025-05-21,Manager approved
+LR0197,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Casual Leave,2025-05-18,2025-05-21,2025-05-22,2,Personal appointment,Approved,12,10,2025-05-19,Manager approved
+LR0198,EMP039,Kavya Das,Finance,Hyderabad,Casual Leave,2025-05-09,2025-05-21,2025-05-23,3,Family event,Approved,12,9,2025-05-11,Manager approved
+LR0199,EMP090,Aditi Mehta,IT,Bengaluru,Casual Leave,2025-05-14,2025-05-21,2025-05-23,3,Family event,Approved,12,9,2025-05-14,Manager approved
+LR0200,EMP035,Kavya Patel,Customer Support,Hyderabad,Casual Leave,2025-05-19,2025-05-26,2025-05-26,1,Personal work,Approved,10,9,2025-05-20,Manager approved
+LR0201,EMP010,Aditya Singh,IT,Mumbai,Sick Leave,2025-05-25,2025-05-26,2025-05-26,1,Medical appointment,Approved,10,9,2025-05-25,Manager approved
+LR0202,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2025-05-17,2025-05-26,2025-05-27,2,Family event,Approved,12,10,2025-05-18,Manager approved
+LR0203,EMP024,Riya Sen,IT,Bengaluru,Sick Leave,2025-05-25,2025-05-26,2025-05-29,4,Illness,Approved,10,6,2025-05-27,Manager approved
+LR0204,EMP008,Arjun Patel,Customer Support,Mumbai,Sick Leave,2025-05-26,2025-05-26,2025-05-26,1,Recovery,Cancelled,9,9,2025-05-26,Withdrawn by employee
+LR0205,EMP050,Meera Rao,Marketing,Mumbai,Sick Leave,2025-05-26,2025-05-26,2025-05-27,2,Illness,Approved,10,8,2025-05-28,Manager approved
+LR0206,EMP048,Vivaan Das,Data Analytics,Hyderabad,Sick Leave,2025-05-25,2025-05-26,2025-05-26,1,Illness,Rejected,2,2,2025-05-25,Team coverage unavailable
+LR0207,EMP064,Aditya Patel,Data Analytics,Kolkata,Casual Leave,2025-05-12,2025-05-26,2025-05-26,1,Personal appointment,Approved,11,10,2025-05-12,Manager approved
+LR0208,EMP093,Isha Gupta,Data Analytics,Kolkata,Casual Leave,2025-05-19,2025-05-28,2025-05-29,2,Personal work,Approved,10,8,2025-05-21,Manager approved
+LR0209,EMP078,Aarav Bose,Operations,Kolkata,Casual Leave,2025-05-17,2025-05-28,2025-05-29,2,Family event,Approved,12,10,2025-05-18,Manager approved
+LR0210,EMP047,Rahul Rao,Marketing,Bengaluru,Casual Leave,2025-05-21,2025-05-28,2025-05-29,2,Personal work,Approved,8,6,2025-05-21,Manager approved
+LR0211,EMP036,Aman Rao,Marketing,Bengaluru,Earned Leave,2025-05-20,2025-05-29,2025-05-30,2,Vacation,Approved,13,11,2025-05-20,Manager approved
+LR0212,EMP045,Raj Das,Finance,Kolkata,Casual Leave,2025-05-24,2025-05-30,2025-05-30,1,Family event,Rejected,12,12,2025-05-26,Team coverage unavailable
+LR0213,EMP029,Rohan Singh,Marketing,Kolkata,Casual Leave,2025-05-26,2025-05-30,2025-06-02,2,Family event,Approved,11,9,2025-05-27,Manager approved
+LR0214,EMP089,Isha Sharma,Sales,Mumbai,Sick Leave,2025-06-01,2025-06-02,2025-06-04,3,Recovery,Approved,10,7,2025-06-02,Manager approved
+LR0215,EMP026,Sneha Singh,Operations,Mumbai,Casual Leave,2025-05-25,2025-06-02,2025-06-02,1,Personal appointment,Approved,10,9,2025-05-26,Manager approved
+LR0216,EMP100,Aditi Gupta,Human Resources,Bengaluru,Sick Leave,2025-05-31,2025-06-02,2025-06-03,2,Illness,Cancelled,10,10,2025-06-02,Withdrawn by employee
+LR0217,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2025-05-21,2025-06-02,2025-06-02,1,Personal work,Approved,9,8,2025-05-21,Manager approved
+LR0218,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2025-05-26,2025-06-02,2025-06-03,2,Personal work,Approved,7,5,2025-05-28,Manager approved
+LR0219,EMP032,Karan Das,Finance,Hyderabad,Casual Leave,2025-05-25,2025-06-04,2025-06-04,1,Family event,Approved,11,10,2025-05-25,Manager approved
+LR0220,EMP007,Rohan Rao,Marketing,Bengaluru,Casual Leave,2025-05-26,2025-06-04,2025-06-04,1,Family event,Approved,12,11,2025-05-28,Manager approved
+LR0221,EMP084,Riya Bose,Finance,Hyderabad,Sick Leave,2025-06-05,2025-06-05,2025-06-05,1,Recovery,Pending,10,10,,Awaiting manager review
+LR0222,EMP089,Isha Sharma,Sales,Mumbai,Sick Leave,2025-06-05,2025-06-06,2025-06-06,1,Recovery,Approved,7,6,2025-06-07,Manager approved
+LR0223,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2025-05-28,2025-06-06,2025-06-06,1,Personal appointment,Rejected,11,11,2025-05-28,Team coverage unavailable
+LR0224,EMP075,Diya Bose,IT,Hyderabad,Casual Leave,2025-06-04,2025-06-09,2025-06-10,2,Family event,Approved,12,10,2025-06-05,Manager approved
+LR0225,EMP045,Raj Das,Finance,Kolkata,Casual Leave,2025-05-27,2025-06-09,2025-06-12,4,Family event,Approved,12,8,2025-05-29,Manager approved
+LR0226,EMP014,Priya Das,Finance,Mumbai,Casual Leave,2025-05-27,2025-06-09,2025-06-09,1,Family event,Approved,12,11,2025-05-28,Manager approved
+LR0227,EMP063,Kavya Sharma,Marketing,Kolkata,Casual Leave,2025-05-26,2025-06-09,2025-06-09,1,Family event,Approved,10,9,2025-05-27,Manager approved
+LR0228,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2025-06-07,2025-06-12,2025-06-17,4,Personal appointment,Approved,11,7,2025-06-07,Manager approved
+LR0229,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2025-05-29,2025-06-12,2025-06-13,2,Family event,Approved,10,8,2025-05-31,Manager approved
+LR0230,EMP035,Kavya Patel,Customer Support,Hyderabad,Sick Leave,2025-06-11,2025-06-13,2025-06-13,1,Illness,Approved,10,9,2025-06-11,Manager approved
+LR0231,EMP025,Rohan Sharma,IT,Kolkata,Sick Leave,2025-06-12,2025-06-13,2025-06-16,2,Illness,Approved,7,5,2025-06-13,Manager approved
+LR0232,EMP031,Priya Sharma,Finance,Mumbai,Earned Leave,2025-06-05,2025-06-16,2025-06-18,3,Family visit,Approved,15,12,2025-06-07,Manager approved
+LR0233,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2025-06-12,2025-06-16,2025-06-19,4,Personal work,Approved,11,7,2025-06-12,Manager approved
+LR0234,EMP043,Raj Rao,Human Resources,Kolkata,Sick Leave,2025-06-16,2025-06-16,2025-06-17,2,Medical appointment,Approved,10,8,2025-06-17,Manager approved
+LR0235,EMP052,Raj Singh,Finance,Kolkata,Earned Leave,2025-06-13,2025-06-19,2025-06-24,4,Family visit,Approved,15,11,2025-06-14,Manager approved
+LR0236,EMP095,Raj Mehta,Sales,Hyderabad,Sick Leave,2025-06-21,2025-06-23,2025-06-23,1,Recovery,Approved,6,5,2025-06-21,Manager approved
+LR0237,EMP100,Aditi Gupta,Human Resources,Bengaluru,Casual Leave,2025-06-20,2025-06-23,2025-06-24,2,Family event,Approved,12,10,2025-06-21,Manager approved
+LR0238,EMP009,Kavya Mehta,Operations,Hyderabad,Casual Leave,2025-06-13,2025-06-23,2025-06-23,1,Personal work,Approved,11,10,2025-06-14,Manager approved
+LR0239,EMP063,Kavya Sharma,Marketing,Kolkata,Casual Leave,2025-06-12,2025-06-23,2025-06-23,1,Personal work,Approved,9,8,2025-06-14,Manager approved
+LR0240,EMP027,Nisha Das,Human Resources,Kolkata,Sick Leave,2025-06-23,2025-06-23,2025-06-23,1,Medical appointment,Approved,10,9,2025-06-25,Manager approved
+LR0241,EMP044,Aditya Gupta,Human Resources,Hyderabad,Earned Leave,2025-06-10,2025-06-24,2025-06-24,1,Planned break,Approved,15,14,2025-06-11,Manager approved
+LR0242,EMP083,Meera Roy,Marketing,Mumbai,Casual Leave,2025-06-13,2025-06-24,2025-06-26,3,Personal work,Approved,12,9,2025-06-14,Manager approved
+LR0243,EMP042,Kavya Roy,Marketing,Hyderabad,Earned Leave,2025-06-17,2025-06-25,2025-06-26,2,Vacation,Approved,15,13,2025-06-17,Manager approved
+LR0244,EMP002,Aditya Mehta,Finance,Hyderabad,Casual Leave,2025-06-15,2025-06-25,2025-06-27,3,Family event,Approved,12,9,2025-06-16,Manager approved
+LR0245,EMP058,Vivaan Rao,Finance,Hyderabad,Earned Leave,2025-06-21,2025-06-26,2025-06-26,1,Vacation,Approved,15,14,2025-06-23,Manager approved
+LR0246,EMP080,Aman Das,IT,Kolkata,Earned Leave,2025-06-21,2025-06-26,2025-06-27,2,Family visit,Approved,15,13,2025-06-23,Manager approved
+LR0247,EMP083,Meera Roy,Marketing,Mumbai,Sick Leave,2025-06-27,2025-06-27,2025-06-27,1,Medical appointment,Approved,4,3,2025-06-28,Manager approved
+LR0248,EMP096,Raj Bose,Operations,Kolkata,Sick Leave,2025-06-29,2025-06-30,2025-06-30,1,Medical appointment,Approved,8,7,2025-06-30,Manager approved
+LR0249,EMP098,Aditya Bose,Sales,Hyderabad,Sick Leave,2025-06-28,2025-06-30,2025-07-01,2,Illness,Approved,10,8,2025-06-30,Manager approved
+LR0250,EMP034,Sai Sharma,IT,Bengaluru,Casual Leave,2025-06-22,2025-06-30,2025-06-30,1,Personal work,Approved,12,11,2025-06-23,Manager approved
+LR0251,EMP023,Nisha Rao,Sales,Hyderabad,Casual Leave,2025-06-21,2025-06-30,2025-06-30,1,Personal work,Approved,12,11,2025-06-23,Manager approved
+LR0252,EMP076,Sneha Gupta,Sales,Hyderabad,Casual Leave,2025-06-17,2025-06-30,2025-07-01,2,Family event,Approved,11,9,2025-06-17,Manager approved
+LR0253,EMP034,Sai Sharma,IT,Bengaluru,Sick Leave,2025-07-01,2025-07-02,2025-07-08,5,Recovery,Approved,10,5,2025-07-01,Manager approved
+LR0254,EMP016,Aarav Mehta,Sales,Kolkata,Earned Leave,2025-06-21,2025-07-02,2025-07-02,1,Planned break,Approved,15,14,2025-06-23,Manager approved
+LR0255,EMP047,Rahul Rao,Marketing,Bengaluru,Casual Leave,2025-06-20,2025-07-03,2025-07-04,2,Personal work,Approved,6,4,2025-06-22,Manager approved
+LR0256,EMP005,Karan Sharma,Data Analytics,Hyderabad,Earned Leave,2025-06-22,2025-07-03,2025-07-03,1,Family visit,Rejected,15,15,2025-06-22,Team coverage unavailable
+LR0257,EMP020,Rohan Bose,IT,Mumbai,Earned Leave,2025-06-29,2025-07-03,2025-07-07,3,Family visit,Approved,15,12,2025-06-29,Manager approved
+LR0258,EMP036,Aman Rao,Marketing,Bengaluru,Earned Leave,2025-06-24,2025-07-07,2025-07-07,1,Family visit,Approved,11,10,2025-06-25,Manager approved
+LR0259,EMP072,Rohan Sen,Customer Support,Bengaluru,Earned Leave,2025-06-23,2025-07-07,2025-07-09,3,Vacation,Approved,15,12,2025-06-24,Manager approved
+LR0260,EMP044,Aditya Gupta,Human Resources,Hyderabad,Casual Leave,2025-07-04,2025-07-07,2025-07-07,1,Personal work,Approved,12,11,2025-07-04,Manager approved
+LR0261,EMP063,Kavya Sharma,Marketing,Kolkata,Earned Leave,2025-07-03,2025-07-08,2025-07-09,2,Family visit,Cancelled,15,15,2025-07-04,Withdrawn by employee
+LR0262,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2025-07-04,2025-07-09,2025-07-10,2,Personal work,Approved,7,5,2025-07-04,Manager approved
+LR0263,EMP095,Raj Mehta,Sales,Hyderabad,Sick Leave,2025-07-10,2025-07-10,2025-07-10,1,Illness,Approved,5,4,2025-07-11,Manager approved
+LR0264,EMP064,Aditya Patel,Data Analytics,Kolkata,Earned Leave,2025-07-04,2025-07-10,2025-07-15,4,Family visit,Approved,15,11,2025-07-05,Manager approved
+LR0265,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2025-07-02,2025-07-10,2025-07-10,1,Personal appointment,Approved,12,11,2025-07-03,Manager approved
+LR0266,EMP054,Riya Das,Customer Support,Mumbai,Sick Leave,2025-07-11,2025-07-11,2025-07-11,1,Illness,Rejected,10,10,2025-07-11,Team coverage unavailable
+LR0267,EMP012,Meera Bose,Finance,Hyderabad,Casual Leave,2025-07-04,2025-07-11,2025-07-14,2,Personal appointment,Approved,10,8,2025-07-06,Manager approved
+LR0268,EMP082,Isha Rao,Finance,Kolkata,Sick Leave,2025-07-13,2025-07-14,2025-07-15,2,Medical appointment,Approved,10,8,2025-07-14,Manager approved
+LR0269,EMP084,Riya Bose,Finance,Hyderabad,Casual Leave,2025-07-11,2025-07-14,2025-07-15,2,Personal work,Approved,11,9,2025-07-11,Manager approved
+LR0270,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Earned Leave,2025-07-05,2025-07-14,2025-07-16,3,Family visit,Approved,15,12,2025-07-05,Manager approved
+LR0271,EMP027,Nisha Das,Human Resources,Kolkata,Casual Leave,2025-06-30,2025-07-14,2025-07-15,2,Personal appointment,Cancelled,12,12,2025-07-01,Withdrawn by employee
+LR0272,EMP046,Aman Mehta,Operations,Kolkata,Casual Leave,2025-06-30,2025-07-14,2025-07-17,4,Personal work,Approved,10,6,2025-07-02,Manager approved
+LR0273,EMP083,Meera Roy,Marketing,Mumbai,Casual Leave,2025-07-09,2025-07-15,2025-07-17,3,Personal work,Approved,9,6,2025-07-10,Manager approved
+LR0274,EMP059,Priya Roy,Marketing,Hyderabad,Sick Leave,2025-07-14,2025-07-15,2025-07-15,1,Recovery,Approved,10,9,2025-07-14,Manager approved
+LR0275,EMP031,Priya Sharma,Finance,Mumbai,Sick Leave,2025-07-14,2025-07-16,2025-07-16,1,Recovery,Pending,6,6,,Awaiting manager review
+LR0276,EMP028,Ananya Rao,Operations,Bengaluru,Casual Leave,2025-07-13,2025-07-17,2025-07-17,1,Personal work,Approved,12,11,2025-07-14,Manager approved
+LR0277,EMP061,Karan Gupta,Customer Support,Hyderabad,Casual Leave,2025-07-12,2025-07-18,2025-07-23,4,Personal appointment,Approved,12,8,2025-07-14,Manager approved
+LR0278,EMP064,Aditya Patel,Data Analytics,Kolkata,Sick Leave,2025-07-21,2025-07-21,2025-07-22,2,Illness,Cancelled,9,9,2025-07-23,Withdrawn by employee
+LR0279,EMP017,Aarav Rao,Finance,Bengaluru,Earned Leave,2025-07-13,2025-07-22,2025-07-22,1,Vacation,Approved,15,14,2025-07-14,Manager approved
+LR0280,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2025-07-11,2025-07-23,2025-07-24,2,Personal appointment,Approved,11,9,2025-07-11,Manager approved
+LR0281,EMP047,Rahul Rao,Marketing,Bengaluru,Casual Leave,2025-07-20,2025-07-23,2025-07-25,3,Personal work,Approved,4,1,2025-07-21,Manager approved
+LR0282,EMP063,Kavya Sharma,Marketing,Kolkata,Casual Leave,2025-07-10,2025-07-24,2025-07-28,3,Family event,Approved,8,5,2025-07-10,Manager approved
+LR0283,EMP062,Riya Rao,Sales,Mumbai,Casual Leave,2025-07-18,2025-07-24,2025-07-24,1,Personal appointment,Approved,8,7,2025-07-20,Manager approved
+LR0284,EMP089,Isha Sharma,Sales,Mumbai,Sick Leave,2025-07-23,2025-07-25,2025-07-25,1,Recovery,Approved,6,5,2025-07-23,Manager approved
+LR0285,EMP089,Isha Sharma,Sales,Mumbai,Casual Leave,2025-07-25,2025-07-28,2025-07-30,3,Personal appointment,Approved,11,8,2025-07-27,Manager approved
+LR0286,EMP065,Priya Rao,Human Resources,Kolkata,Sick Leave,2025-07-26,2025-07-28,2025-07-28,1,Illness,Rejected,10,10,2025-07-27,Team coverage unavailable
+LR0287,EMP055,Karan Patel,Data Analytics,Kolkata,Earned Leave,2025-07-22,2025-07-28,2025-07-31,4,Planned break,Approved,15,11,2025-07-24,Manager approved
+LR0288,EMP066,Nisha Bose,Finance,Hyderabad,Earned Leave,2025-07-20,2025-07-28,2025-07-28,1,Family visit,Rejected,15,15,2025-07-22,Team coverage unavailable
+LR0289,EMP010,Aditya Singh,IT,Mumbai,Casual Leave,2025-07-22,2025-07-28,2025-07-30,3,Family event,Approved,11,8,2025-07-23,Manager approved
+LR0290,EMP018,Aditya Sen,Operations,Kolkata,Earned Leave,2025-07-17,2025-07-31,2025-08-04,3,Vacation,Approved,15,12,2025-07-18,Manager approved
+LR0291,EMP087,Sai Mehta,Sales,Hyderabad,Casual Leave,2025-07-17,2025-07-31,2025-07-31,1,Family event,Approved,9,8,2025-07-19,Manager approved
+LR0292,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Sick Leave,2025-07-30,2025-08-01,2025-08-04,2,Recovery,Approved,4,2,2025-07-30,Manager approved
+LR0293,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2025-07-24,2025-08-04,2025-08-04,1,Personal work,Approved,9,8,2025-07-25,Manager approved
+LR0294,EMP031,Priya Sharma,Finance,Mumbai,Earned Leave,2025-07-28,2025-08-04,2025-08-05,2,Planned break,Pending,12,12,,Awaiting manager review
+LR0295,EMP042,Kavya Roy,Marketing,Hyderabad,Sick Leave,2025-08-03,2025-08-05,2025-08-05,1,Recovery,Approved,10,9,2025-08-03,Manager approved
+LR0296,EMP057,Sai Bose,Customer Support,Bengaluru,Earned Leave,2025-07-26,2025-08-05,2025-08-05,1,Family visit,Approved,15,14,2025-07-28,Manager approved
+LR0297,EMP017,Aarav Rao,Finance,Bengaluru,Sick Leave,2025-08-04,2025-08-05,2025-08-06,2,Recovery,Approved,10,8,2025-08-06,Manager approved
+LR0298,EMP065,Priya Rao,Human Resources,Kolkata,Casual Leave,2025-07-28,2025-08-06,2025-08-07,2,Personal appointment,Approved,11,9,2025-07-30,Manager approved
+LR0299,EMP001,Sneha Sen,Customer Support,Bengaluru,Sick Leave,2025-08-06,2025-08-07,2025-08-07,1,Illness,Approved,8,7,2025-08-07,Manager approved
+LR0300,EMP058,Vivaan Rao,Finance,Hyderabad,Earned Leave,2025-07-25,2025-08-08,2025-08-08,1,Planned break,Approved,14,13,2025-07-26,Manager approved
+LR0301,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2025-08-02,2025-08-08,2025-08-12,3,Family event,Approved,8,5,2025-08-04,Manager approved
+LR0302,EMP046,Aman Mehta,Operations,Kolkata,Earned Leave,2025-08-03,2025-08-08,2025-08-08,1,Family visit,Approved,15,14,2025-08-04,Manager approved
+LR0303,EMP074,Aman Bose,Customer Support,Mumbai,Earned Leave,2025-07-26,2025-08-08,2025-08-11,2,Vacation,Approved,15,13,2025-07-28,Manager approved
+LR0304,EMP076,Sneha Gupta,Sales,Hyderabad,Earned Leave,2025-07-29,2025-08-11,2025-08-11,1,Vacation,Approved,15,14,2025-07-29,Manager approved
+LR0305,EMP068,Raj Sen,Data Analytics,Mumbai,Casual Leave,2025-08-08,2025-08-11,2025-08-12,2,Family event,Approved,12,10,2025-08-08,Manager approved
+LR0306,EMP096,Raj Bose,Operations,Kolkata,Sick Leave,2025-08-12,2025-08-12,2025-08-12,1,Recovery,Approved,7,6,2025-08-13,Manager approved
+LR0307,EMP002,Aditya Mehta,Finance,Hyderabad,Sick Leave,2025-08-10,2025-08-12,2025-08-12,1,Recovery,Approved,10,9,2025-08-12,Manager approved
+LR0308,EMP051,Arjun Das,Customer Support,Hyderabad,Earned Leave,2025-07-31,2025-08-12,2025-08-14,3,Family visit,Approved,15,12,2025-07-31,Manager approved
+LR0309,EMP077,Aman Roy,Human Resources,Kolkata,Casual Leave,2025-08-01,2025-08-13,2025-08-15,3,Personal appointment,Approved,10,7,2025-08-01,Manager approved
+LR0310,EMP078,Aarav Bose,Operations,Kolkata,Sick Leave,2025-08-12,2025-08-14,2025-08-14,1,Illness,Approved,10,9,2025-08-13,Manager approved
+LR0311,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2025-08-01,2025-08-14,2025-08-14,1,Personal work,Approved,5,4,2025-08-03,Manager approved
+LR0312,EMP079,Karan Rao,Human Resources,Mumbai,Sick Leave,2025-08-14,2025-08-15,2025-08-18,2,Recovery,Rejected,10,10,2025-08-14,Team coverage unavailable
+LR0313,EMP079,Karan Rao,Human Resources,Mumbai,Sick Leave,2025-08-13,2025-08-15,2025-08-15,1,Illness,Approved,10,9,2025-08-15,Manager approved
+LR0314,EMP030,Diya Gupta,Marketing,Kolkata,Casual Leave,2025-08-14,2025-08-18,2025-08-18,1,Personal appointment,Rejected,12,12,2025-08-14,Team coverage unavailable
+LR0315,EMP017,Aarav Rao,Finance,Bengaluru,Earned Leave,2025-08-07,2025-08-18,2025-08-20,3,Planned break,Approved,14,11,2025-08-07,Manager approved
+LR0316,EMP023,Nisha Rao,Sales,Hyderabad,Earned Leave,2025-08-07,2025-08-18,2025-08-22,5,Vacation,Approved,12,7,2025-08-09,Manager approved
+LR0317,EMP092,Nisha Mehta,Finance,Kolkata,Sick Leave,2025-08-16,2025-08-18,2025-08-19,2,Recovery,Approved,6,4,2025-08-16,Manager approved
+LR0318,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2025-08-08,2025-08-19,2025-08-22,4,Family event,Approved,8,4,2025-08-10,Manager approved
+LR0319,EMP031,Priya Sharma,Finance,Mumbai,Casual Leave,2025-08-15,2025-08-19,2025-08-20,2,Personal work,Approved,10,8,2025-08-16,Manager approved
+LR0320,EMP068,Raj Sen,Data Analytics,Mumbai,Sick Leave,2025-08-18,2025-08-20,2025-08-20,1,Recovery,Approved,7,6,2025-08-19,Manager approved
+LR0321,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2025-08-18,2025-08-22,2025-08-26,3,Personal appointment,Approved,5,2,2025-08-20,Manager approved
+LR0322,EMP015,Ananya Mehta,Customer Support,Mumbai,Sick Leave,2025-08-21,2025-08-22,2025-08-22,1,Recovery,Approved,10,9,2025-08-21,Manager approved
+LR0323,EMP037,Sneha Mehta,Customer Support,Bengaluru,Sick Leave,2025-08-23,2025-08-25,2025-08-25,1,Medical appointment,Cancelled,10,10,2025-08-24,Withdrawn by employee
+LR0324,EMP091,Meera Gupta,Data Analytics,Bengaluru,Sick Leave,2025-08-24,2025-08-25,2025-08-27,3,Medical appointment,Approved,10,7,2025-08-25,Manager approved
+LR0325,EMP088,Arjun Gupta,Operations,Hyderabad,Earned Leave,2025-08-19,2025-08-28,2025-09-01,3,Family visit,Approved,12,9,2025-08-21,Manager approved
+LR0326,EMP058,Vivaan Rao,Finance,Hyderabad,Sick Leave,2025-08-27,2025-08-28,2025-08-28,1,Recovery,Approved,4,3,2025-08-29,Manager approved
+LR0327,EMP097,Kavya Sen,Marketing,Bengaluru,Sick Leave,2025-08-29,2025-08-29,2025-08-29,1,Recovery,Approved,10,9,2025-08-31,Manager approved
+LR0328,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2025-08-22,2025-08-29,2025-08-29,1,Family event,Approved,10,9,2025-08-23,Manager approved
+LR0329,EMP013,Aditya Roy,IT,Mumbai,Earned Leave,2025-08-20,2025-08-29,2025-08-29,1,Vacation,Approved,15,14,2025-08-21,Manager approved
+LR0330,EMP052,Raj Singh,Finance,Kolkata,Casual Leave,2025-08-17,2025-08-29,2025-08-29,1,Personal appointment,Approved,12,11,2025-08-18,Manager approved
+LR0331,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2025-08-29,2025-09-01,2025-09-01,1,Personal appointment,Approved,9,8,2025-08-29,Manager approved
+LR0332,EMP009,Kavya Mehta,Operations,Hyderabad,Sick Leave,2025-08-31,2025-09-01,2025-09-01,1,Recovery,Approved,10,9,2025-09-01,Manager approved
+LR0333,EMP074,Aman Bose,Customer Support,Mumbai,Sick Leave,2025-08-30,2025-09-01,2025-09-01,1,Recovery,Approved,9,8,2025-09-01,Manager approved
+LR0334,EMP081,Aditya Das,Finance,Hyderabad,Casual Leave,2025-08-28,2025-09-02,2025-09-02,1,Family event,Approved,12,11,2025-08-29,Manager approved
+LR0335,EMP090,Aditi Mehta,IT,Bengaluru,Sick Leave,2025-09-02,2025-09-02,2025-09-02,1,Medical appointment,Approved,10,9,2025-09-04,Manager approved
+LR0336,EMP056,Raj Roy,Finance,Kolkata,Casual Leave,2025-08-27,2025-09-02,2025-09-02,1,Family event,Approved,12,11,2025-08-27,Manager approved
+LR0337,EMP078,Aarav Bose,Operations,Kolkata,Sick Leave,2025-09-01,2025-09-03,2025-09-03,1,Illness,Approved,9,8,2025-09-03,Manager approved
+LR0338,EMP072,Rohan Sen,Customer Support,Bengaluru,Sick Leave,2025-09-04,2025-09-04,2025-09-05,2,Medical appointment,Approved,10,8,2025-09-04,Manager approved
+LR0339,EMP088,Arjun Gupta,Operations,Hyderabad,Sick Leave,2025-09-03,2025-09-04,2025-09-05,2,Recovery,Rejected,10,10,2025-09-05,Team coverage unavailable
+LR0340,EMP098,Aditya Bose,Sales,Hyderabad,Earned Leave,2025-08-23,2025-09-04,2025-09-08,3,Vacation,Rejected,15,15,2025-08-25,Team coverage unavailable
+LR0341,EMP004,Kavya Bose,Data Analytics,Mumbai,Casual Leave,2025-08-23,2025-09-05,2025-09-08,2,Personal work,Approved,9,7,2025-08-25,Manager approved
+LR0342,EMP081,Aditya Das,Finance,Hyderabad,Casual Leave,2025-08-30,2025-09-08,2025-09-10,3,Personal appointment,Approved,11,8,2025-08-31,Manager approved
+LR0343,EMP061,Karan Gupta,Customer Support,Hyderabad,Sick Leave,2025-09-07,2025-09-08,2025-09-08,1,Medical appointment,Pending,8,8,,Awaiting manager review
+LR0344,EMP043,Raj Rao,Human Resources,Kolkata,Earned Leave,2025-08-30,2025-09-08,2025-09-10,3,Vacation,Pending,15,15,,Awaiting manager review
+LR0345,EMP062,Riya Rao,Sales,Mumbai,Earned Leave,2025-09-02,2025-09-08,2025-09-09,2,Planned break,Approved,14,12,2025-09-02,Manager approved
+LR0346,EMP007,Rohan Rao,Marketing,Bengaluru,Sick Leave,2025-09-06,2025-09-08,2025-09-08,1,Medical appointment,Approved,10,9,2025-09-06,Manager approved
+LR0347,EMP095,Raj Mehta,Sales,Hyderabad,Sick Leave,2025-09-07,2025-09-08,2025-09-09,2,Medical appointment,Approved,4,2,2025-09-09,Manager approved
+LR0348,EMP002,Aditya Mehta,Finance,Hyderabad,Casual Leave,2025-08-27,2025-09-08,2025-09-08,1,Personal work,Approved,9,8,2025-08-29,Manager approved
+LR0349,EMP098,Aditya Bose,Sales,Hyderabad,Sick Leave,2025-09-11,2025-09-11,2025-09-12,2,Recovery,Approved,8,6,2025-09-13,Manager approved
+LR0350,EMP013,Aditya Roy,IT,Mumbai,Sick Leave,2025-09-10,2025-09-11,2025-09-11,1,Recovery,Cancelled,10,10,2025-09-12,Withdrawn by employee
+LR0351,EMP014,Priya Das,Finance,Mumbai,Sick Leave,2025-09-10,2025-09-12,2025-09-12,1,Medical appointment,Approved,8,7,2025-09-11,Manager approved
+LR0352,EMP078,Aarav Bose,Operations,Kolkata,Casual Leave,2025-09-03,2025-09-12,2025-09-17,4,Family event,Approved,10,6,2025-09-03,Manager approved
+LR0353,EMP089,Isha Sharma,Sales,Mumbai,Sick Leave,2025-09-14,2025-09-15,2025-09-15,1,Illness,Approved,5,4,2025-09-16,Manager approved
+LR0354,EMP068,Raj Sen,Data Analytics,Mumbai,Sick Leave,2025-09-14,2025-09-15,2025-09-17,3,Medical appointment,Approved,6,3,2025-09-16,Manager approved
+LR0355,EMP031,Priya Sharma,Finance,Mumbai,Sick Leave,2025-09-15,2025-09-16,2025-09-17,2,Illness,Approved,6,4,2025-09-15,Manager approved
+LR0356,EMP071,Raj Sharma,Customer Support,Kolkata,Sick Leave,2025-09-15,2025-09-16,2025-09-16,1,Medical appointment,Approved,7,6,2025-09-16,Manager approved
+LR0357,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2025-09-06,2025-09-19,2025-09-19,1,Personal work,Approved,4,3,2025-09-08,Manager approved
+LR0358,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Sick Leave,2025-09-20,2025-09-22,2025-09-22,1,Illness,Approved,6,5,2025-09-20,Manager approved
+LR0359,EMP022,Priya Gupta,IT,Kolkata,Earned Leave,2025-09-15,2025-09-22,2025-09-25,4,Family visit,Approved,15,11,2025-09-17,Manager approved
+LR0360,EMP019,Rohan Patel,Sales,Mumbai,Casual Leave,2025-09-10,2025-09-22,2025-09-23,2,Personal work,Approved,12,10,2025-09-11,Manager approved
+LR0361,EMP044,Aditya Gupta,Human Resources,Hyderabad,Sick Leave,2025-09-21,2025-09-22,2025-09-23,2,Illness,Approved,10,8,2025-09-22,Manager approved
+LR0362,EMP021,Isha Bose,Human Resources,Bengaluru,Sick Leave,2025-09-21,2025-09-22,2025-09-23,2,Illness,Approved,10,8,2025-09-22,Manager approved
+LR0363,EMP093,Isha Gupta,Data Analytics,Kolkata,Casual Leave,2025-09-18,2025-09-23,2025-09-23,1,Personal work,Cancelled,8,8,2025-09-19,Withdrawn by employee
+LR0364,EMP001,Sneha Sen,Customer Support,Bengaluru,Casual Leave,2025-09-13,2025-09-25,2025-09-25,1,Personal appointment,Approved,10,9,2025-09-13,Manager approved
+LR0365,EMP002,Aditya Mehta,Finance,Hyderabad,Sick Leave,2025-09-25,2025-09-25,2025-09-26,2,Illness,Approved,9,7,2025-09-27,Manager approved
+LR0366,EMP082,Isha Rao,Finance,Kolkata,Casual Leave,2025-09-22,2025-09-26,2025-09-26,1,Personal appointment,Approved,12,11,2025-09-22,Manager approved
+LR0367,EMP028,Ananya Rao,Operations,Bengaluru,Sick Leave,2025-09-27,2025-09-29,2025-09-29,1,Medical appointment,Pending,10,10,,Awaiting manager review
+LR0368,EMP074,Aman Bose,Customer Support,Mumbai,Sick Leave,2025-09-29,2025-09-29,2025-10-01,3,Illness,Approved,8,5,2025-09-30,Manager approved
+LR0369,EMP009,Kavya Mehta,Operations,Hyderabad,Sick Leave,2025-09-28,2025-09-29,2025-09-30,2,Medical appointment,Approved,9,7,2025-09-28,Manager approved
+LR0370,EMP085,Meera Mehta,Human Resources,Kolkata,Casual Leave,2025-09-15,2025-09-29,2025-09-30,2,Personal appointment,Approved,12,10,2025-09-17,Manager approved
+LR0371,EMP053,Aditya Sharma,Customer Support,Bengaluru,Casual Leave,2025-09-18,2025-09-29,2025-09-30,2,Personal work,Approved,7,5,2025-09-19,Manager approved
+LR0372,EMP038,Arjun Bose,Data Analytics,Mumbai,Sick Leave,2025-09-27,2025-09-29,2025-09-29,1,Illness,Approved,10,9,2025-09-29,Manager approved
+LR0373,EMP027,Nisha Das,Human Resources,Kolkata,Sick Leave,2025-09-29,2025-10-01,2025-10-06,4,Medical appointment,Approved,9,5,2025-10-01,Manager approved
+LR0374,EMP046,Aman Mehta,Operations,Kolkata,Sick Leave,2025-09-29,2025-10-01,2025-10-01,1,Medical appointment,Approved,9,8,2025-09-29,Manager approved
+LR0375,EMP074,Aman Bose,Customer Support,Mumbai,Earned Leave,2025-09-28,2025-10-01,2025-10-02,2,Planned break,Approved,13,11,2025-09-30,Manager approved
+LR0376,EMP076,Sneha Gupta,Sales,Hyderabad,Casual Leave,2025-09-25,2025-10-02,2025-10-02,1,Personal work,Approved,9,8,2025-09-25,Manager approved
+LR0377,EMP007,Rohan Rao,Marketing,Bengaluru,Casual Leave,2025-09-28,2025-10-02,2025-10-03,2,Family event,Approved,11,9,2025-09-30,Manager approved
+LR0378,EMP015,Ananya Mehta,Customer Support,Mumbai,Sick Leave,2025-09-30,2025-10-02,2025-10-06,3,Illness,Approved,9,6,2025-09-30,Manager approved
+LR0379,EMP064,Aditya Patel,Data Analytics,Kolkata,Casual Leave,2025-09-25,2025-10-02,2025-10-02,1,Personal work,Pending,10,10,,Awaiting manager review
+LR0380,EMP080,Aman Das,IT,Kolkata,Earned Leave,2025-09-23,2025-10-02,2025-10-02,1,Family visit,Approved,13,12,2025-09-25,Manager approved
+LR0381,EMP018,Aditya Sen,Operations,Kolkata,Casual Leave,2025-09-19,2025-10-03,2025-10-06,2,Family event,Approved,12,10,2025-09-20,Manager approved
+LR0382,EMP081,Aditya Das,Finance,Hyderabad,Sick Leave,2025-10-01,2025-10-03,2025-10-03,1,Illness,Approved,10,9,2025-10-01,Manager approved
+LR0383,EMP100,Aditi Gupta,Human Resources,Bengaluru,Sick Leave,2025-10-01,2025-10-03,2025-10-03,1,Recovery,Cancelled,10,10,2025-10-03,Withdrawn by employee
+LR0384,EMP029,Rohan Singh,Marketing,Kolkata,Sick Leave,2025-10-03,2025-10-03,2025-10-03,1,Recovery,Approved,10,9,2025-10-04,Manager approved
+LR0385,EMP059,Priya Roy,Marketing,Hyderabad,Earned Leave,2025-09-28,2025-10-06,2025-10-07,2,Planned break,Approved,15,13,2025-09-28,Manager approved
+LR0386,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2025-10-04,2025-10-07,2025-10-08,2,Family event,Approved,5,3,2025-10-05,Manager approved
+LR0387,EMP054,Riya Das,Customer Support,Mumbai,Casual Leave,2025-09-24,2025-10-07,2025-10-08,2,Personal work,Approved,12,10,2025-09-25,Manager approved
+LR0388,EMP017,Aarav Rao,Finance,Bengaluru,Casual Leave,2025-10-05,2025-10-08,2025-10-08,1,Family event,Approved,10,9,2025-10-05,Manager approved
+LR0389,EMP093,Isha Gupta,Data Analytics,Kolkata,Casual Leave,2025-09-27,2025-10-08,2025-10-09,2,Personal appointment,Pending,8,8,,Awaiting manager review
+LR0390,EMP017,Aarav Rao,Finance,Bengaluru,Sick Leave,2025-10-09,2025-10-09,2025-10-10,2,Medical appointment,Approved,8,6,2025-10-11,Manager approved
+LR0391,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2025-10-04,2025-10-09,2025-10-09,1,Family event,Approved,8,7,2025-10-06,Manager approved
+LR0392,EMP077,Aman Roy,Human Resources,Kolkata,Sick Leave,2025-10-08,2025-10-10,2025-10-13,2,Recovery,Approved,10,8,2025-10-10,Manager approved
+LR0393,EMP009,Kavya Mehta,Operations,Hyderabad,Sick Leave,2025-10-10,2025-10-10,2025-10-14,3,Recovery,Approved,7,4,2025-10-10,Manager approved
+LR0394,EMP042,Kavya Roy,Marketing,Hyderabad,Sick Leave,2025-10-09,2025-10-10,2025-10-15,4,Recovery,Cancelled,9,9,2025-10-10,Withdrawn by employee
+LR0395,EMP043,Raj Rao,Human Resources,Kolkata,Earned Leave,2025-10-03,2025-10-13,2025-10-16,4,Vacation,Approved,15,11,2025-10-05,Manager approved
+LR0396,EMP082,Isha Rao,Finance,Kolkata,Sick Leave,2025-10-13,2025-10-13,2025-10-14,2,Recovery,Approved,8,6,2025-10-13,Manager approved
+LR0397,EMP049,Diya Rao,IT,Mumbai,Sick Leave,2025-10-13,2025-10-13,2025-10-15,3,Recovery,Approved,9,6,2025-10-15,Manager approved
+LR0398,EMP012,Meera Bose,Finance,Hyderabad,Earned Leave,2025-10-08,2025-10-13,2025-10-13,1,Vacation,Approved,15,14,2025-10-10,Manager approved
+LR0399,EMP098,Aditya Bose,Sales,Hyderabad,Sick Leave,2025-10-11,2025-10-13,2025-10-15,3,Medical appointment,Pending,6,6,,Awaiting manager review
+LR0400,EMP084,Riya Bose,Finance,Hyderabad,Casual Leave,2025-10-09,2025-10-13,2025-10-13,1,Personal work,Approved,9,8,2025-10-09,Manager approved
+LR0401,EMP053,Aditya Sharma,Customer Support,Bengaluru,Casual Leave,2025-10-09,2025-10-14,2025-10-14,1,Personal appointment,Approved,5,4,2025-10-11,Manager approved
+LR0402,EMP019,Rohan Patel,Sales,Mumbai,Casual Leave,2025-10-11,2025-10-14,2025-10-17,4,Family event,Approved,10,6,2025-10-12,Manager approved
+LR0403,EMP010,Aditya Singh,IT,Mumbai,Earned Leave,2025-10-08,2025-10-15,2025-10-16,2,Planned break,Approved,14,12,2025-10-10,Manager approved
+LR0404,EMP040,Aman Singh,Marketing,Kolkata,Earned Leave,2025-10-08,2025-10-15,2025-10-17,3,Vacation,Approved,15,12,2025-10-08,Manager approved
+LR0405,EMP037,Sneha Mehta,Customer Support,Bengaluru,Sick Leave,2025-10-17,2025-10-17,2025-10-20,2,Recovery,Approved,10,8,2025-10-19,Manager approved
+LR0406,EMP013,Aditya Roy,IT,Mumbai,Earned Leave,2025-10-13,2025-10-20,2025-10-22,3,Planned break,Approved,14,11,2025-10-13,Manager approved
+LR0407,EMP069,Sai Das,Marketing,Mumbai,Earned Leave,2025-10-08,2025-10-20,2025-10-20,1,Planned break,Approved,15,14,2025-10-08,Manager approved
+LR0408,EMP005,Karan Sharma,Data Analytics,Hyderabad,Earned Leave,2025-10-13,2025-10-21,2025-10-22,2,Family visit,Approved,15,13,2025-10-13,Manager approved
+LR0409,EMP021,Isha Bose,Human Resources,Bengaluru,Sick Leave,2025-10-19,2025-10-21,2025-10-21,1,Medical appointment,Rejected,8,8,2025-10-21,Team coverage unavailable
+LR0410,EMP088,Arjun Gupta,Operations,Hyderabad,Earned Leave,2025-10-09,2025-10-22,2025-10-23,2,Family visit,Approved,9,7,2025-10-10,Manager approved
+LR0411,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2025-10-13,2025-10-23,2025-10-24,2,Personal appointment,Approved,7,5,2025-10-13,Manager approved
+LR0412,EMP039,Kavya Das,Finance,Hyderabad,Sick Leave,2025-10-23,2025-10-23,2025-10-24,2,Illness,Approved,9,7,2025-10-24,Manager approved
+LR0413,EMP069,Sai Das,Marketing,Mumbai,Casual Leave,2025-10-14,2025-10-23,2025-10-24,2,Personal work,Approved,12,10,2025-10-14,Manager approved
+LR0414,EMP082,Isha Rao,Finance,Kolkata,Earned Leave,2025-10-21,2025-10-27,2025-10-28,2,Family visit,Approved,15,13,2025-10-23,Manager approved
+LR0415,EMP082,Isha Rao,Finance,Kolkata,Sick Leave,2025-10-26,2025-10-27,2025-10-27,1,Medical appointment,Approved,6,5,2025-10-26,Manager approved
+LR0416,EMP080,Aman Das,IT,Kolkata,Sick Leave,2025-10-26,2025-10-27,2025-10-30,4,Illness,Approved,9,5,2025-10-28,Manager approved
+LR0417,EMP012,Meera Bose,Finance,Hyderabad,Earned Leave,2025-10-15,2025-10-29,2025-10-30,2,Planned break,Rejected,14,14,2025-10-16,Team coverage unavailable
+LR0418,EMP012,Meera Bose,Finance,Hyderabad,Casual Leave,2025-10-21,2025-10-30,2025-10-30,1,Personal work,Approved,8,7,2025-10-23,Manager approved
+LR0419,EMP053,Aditya Sharma,Customer Support,Bengaluru,Casual Leave,2025-10-18,2025-10-30,2025-10-31,2,Personal work,Approved,4,2,2025-10-20,Manager approved
+LR0420,EMP008,Arjun Patel,Customer Support,Mumbai,Casual Leave,2025-10-27,2025-10-30,2025-10-31,2,Family event,Approved,12,10,2025-10-28,Manager approved
+LR0421,EMP093,Isha Gupta,Data Analytics,Kolkata,Earned Leave,2025-10-31,2025-11-03,2025-11-04,2,Vacation,Pending,15,15,,Awaiting manager review
+LR0422,EMP072,Rohan Sen,Customer Support,Bengaluru,Casual Leave,2025-10-23,2025-11-03,2025-11-07,5,Personal work,Approved,12,7,2025-10-23,Manager approved
+LR0423,EMP006,Rahul Roy,Sales,Hyderabad,Earned Leave,2025-10-23,2025-11-03,2025-11-04,2,Planned break,Approved,14,12,2025-10-23,Manager approved
+LR0424,EMP016,Aarav Mehta,Sales,Kolkata,Sick Leave,2025-11-04,2025-11-04,2025-11-05,2,Medical appointment,Approved,8,6,2025-11-05,Manager approved
+LR0425,EMP038,Arjun Bose,Data Analytics,Mumbai,Earned Leave,2025-10-28,2025-11-04,2025-11-05,2,Family visit,Approved,15,13,2025-10-29,Manager approved
+LR0426,EMP029,Rohan Singh,Marketing,Kolkata,Sick Leave,2025-11-02,2025-11-04,2025-11-06,3,Recovery,Pending,9,9,,Awaiting manager review
+LR0427,EMP027,Nisha Das,Human Resources,Kolkata,Earned Leave,2025-10-25,2025-11-05,2025-11-07,3,Family visit,Pending,13,13,,Awaiting manager review
+LR0428,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Sick Leave,2025-11-04,2025-11-06,2025-11-06,1,Recovery,Approved,5,4,2025-11-06,Manager approved
+LR0429,EMP084,Riya Bose,Finance,Hyderabad,Casual Leave,2025-11-02,2025-11-06,2025-11-11,4,Personal work,Approved,8,4,2025-11-04,Manager approved
+LR0430,EMP043,Raj Rao,Human Resources,Kolkata,Earned Leave,2025-10-27,2025-11-07,2025-11-07,1,Family visit,Approved,11,10,2025-10-28,Manager approved
+LR0431,EMP035,Kavya Patel,Customer Support,Hyderabad,Casual Leave,2025-10-31,2025-11-10,2025-11-10,1,Family event,Approved,9,8,2025-11-02,Manager approved
+LR0432,EMP055,Karan Patel,Data Analytics,Kolkata,Sick Leave,2025-11-08,2025-11-10,2025-11-10,1,Medical appointment,Pending,3,3,,Awaiting manager review
+LR0433,EMP095,Raj Mehta,Sales,Hyderabad,Casual Leave,2025-11-07,2025-11-11,2025-11-12,2,Personal work,Approved,12,10,2025-11-09,Manager approved
+LR0434,EMP064,Aditya Patel,Data Analytics,Kolkata,Sick Leave,2025-11-10,2025-11-12,2025-11-12,1,Recovery,Rejected,9,9,2025-11-12,Team coverage unavailable
+LR0435,EMP015,Ananya Mehta,Customer Support,Mumbai,Sick Leave,2025-11-12,2025-11-12,2025-11-13,2,Recovery,Approved,6,4,2025-11-13,Manager approved
+LR0436,EMP051,Arjun Das,Customer Support,Hyderabad,Sick Leave,2025-11-12,2025-11-14,2025-11-14,1,Recovery,Approved,6,5,2025-11-14,Manager approved
+LR0437,EMP045,Raj Das,Finance,Kolkata,Earned Leave,2025-11-05,2025-11-14,2025-11-17,2,Planned break,Approved,15,13,2025-11-07,Manager approved
+LR0438,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Sick Leave,2025-11-17,2025-11-17,2025-11-18,2,Medical appointment,Approved,2,0,2025-11-17,Manager approved
+LR0439,EMP045,Raj Das,Finance,Kolkata,Casual Leave,2025-11-12,2025-11-17,2025-11-19,3,Personal work,Pending,8,8,,Awaiting manager review
+LR0440,EMP082,Isha Rao,Finance,Kolkata,Sick Leave,2025-11-15,2025-11-17,2025-11-18,2,Illness,Pending,5,5,,Awaiting manager review
+LR0441,EMP100,Aditi Gupta,Human Resources,Bengaluru,Casual Leave,2025-11-12,2025-11-17,2025-11-18,2,Personal work,Approved,10,8,2025-11-12,Manager approved
+LR0442,EMP087,Sai Mehta,Sales,Hyderabad,Casual Leave,2025-11-08,2025-11-17,2025-11-17,1,Personal work,Approved,8,7,2025-11-09,Manager approved
+LR0443,EMP049,Diya Rao,IT,Mumbai,Earned Leave,2025-11-11,2025-11-18,2025-11-19,2,Vacation,Approved,15,13,2025-11-11,Manager approved
+LR0444,EMP024,Riya Sen,IT,Bengaluru,Earned Leave,2025-11-13,2025-11-19,2025-11-20,2,Family visit,Approved,15,13,2025-11-13,Manager approved
+LR0445,EMP055,Karan Patel,Data Analytics,Kolkata,Sick Leave,2025-11-18,2025-11-19,2025-11-19,1,Medical appointment,Approved,3,2,2025-11-20,Manager approved
+LR0446,EMP034,Sai Sharma,IT,Bengaluru,Earned Leave,2025-11-16,2025-11-19,2025-11-19,1,Family visit,Approved,15,14,2025-11-16,Manager approved
+LR0447,EMP025,Rohan Sharma,IT,Kolkata,Casual Leave,2025-11-14,2025-11-20,2025-11-21,2,Family event,Approved,11,9,2025-11-15,Manager approved
+LR0448,EMP081,Aditya Das,Finance,Hyderabad,Casual Leave,2025-11-11,2025-11-20,2025-11-20,1,Personal work,Approved,8,7,2025-11-13,Manager approved
+LR0449,EMP019,Rohan Patel,Sales,Mumbai,Earned Leave,2025-11-17,2025-11-20,2025-11-20,1,Planned break,Approved,12,11,2025-11-18,Manager approved
+LR0450,EMP063,Kavya Sharma,Marketing,Kolkata,Sick Leave,2025-11-19,2025-11-21,2025-11-24,2,Illness,Approved,9,7,2025-11-19,Manager approved
+LR0451,EMP084,Riya Bose,Finance,Hyderabad,Casual Leave,2025-11-16,2025-11-21,2025-11-26,4,Personal work,Approved,4,0,2025-11-17,Manager approved
+LR0452,EMP068,Raj Sen,Data Analytics,Mumbai,Sick Leave,2025-11-24,2025-11-24,2025-11-24,1,Illness,Approved,3,2,2025-11-26,Manager approved
+LR0453,EMP051,Arjun Das,Customer Support,Hyderabad,Casual Leave,2025-11-12,2025-11-24,2025-11-25,2,Family event,Rejected,10,10,2025-11-13,Team coverage unavailable
+LR0454,EMP054,Riya Das,Customer Support,Mumbai,Casual Leave,2025-11-20,2025-11-24,2025-11-24,1,Family event,Approved,10,9,2025-11-20,Manager approved
+LR0455,EMP045,Raj Das,Finance,Kolkata,Casual Leave,2025-11-19,2025-11-24,2025-11-26,3,Personal work,Approved,8,5,2025-11-21,Manager approved
+LR0456,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2025-11-10,2025-11-24,2025-11-24,1,Personal work,Approved,11,10,2025-11-12,Manager approved
+LR0457,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2025-11-20,2025-11-25,2025-11-25,1,Personal work,Cancelled,8,8,2025-11-22,Withdrawn by employee
+LR0458,EMP087,Sai Mehta,Sales,Hyderabad,Casual Leave,2025-11-17,2025-11-25,2025-11-27,3,Personal appointment,Pending,7,7,,Awaiting manager review
+LR0459,EMP063,Kavya Sharma,Marketing,Kolkata,Casual Leave,2025-11-18,2025-11-25,2025-12-01,5,Family event,Approved,5,0,2025-11-18,Manager approved
+LR0460,EMP002,Aditya Mehta,Finance,Hyderabad,Sick Leave,2025-11-25,2025-11-26,2025-11-27,2,Illness,Rejected,7,7,2025-11-26,Team coverage unavailable
+LR0461,EMP056,Raj Roy,Finance,Kolkata,Sick Leave,2025-11-26,2025-11-27,2025-11-27,1,Recovery,Approved,3,2,2025-11-27,Manager approved
+LR0462,EMP033,Aarav Das,IT,Mumbai,Casual Leave,2025-11-20,2025-11-28,2025-12-02,3,Personal work,Approved,11,8,2025-11-20,Manager approved
+LR0463,EMP022,Priya Gupta,IT,Kolkata,Earned Leave,2025-11-14,2025-11-28,2025-11-28,1,Vacation,Approved,11,10,2025-11-14,Manager approved
+LR0464,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2025-11-19,2025-12-01,2025-12-02,2,Personal work,Approved,9,7,2025-11-21,Manager approved
+LR0465,EMP072,Rohan Sen,Customer Support,Bengaluru,Earned Leave,2025-11-27,2025-12-01,2025-12-02,2,Planned break,Approved,12,10,2025-11-29,Manager approved
+LR0466,EMP100,Aditi Gupta,Human Resources,Bengaluru,Casual Leave,2025-11-17,2025-12-01,2025-12-01,1,Personal work,Approved,8,7,2025-11-18,Manager approved
+LR0467,EMP095,Raj Mehta,Sales,Hyderabad,Casual Leave,2025-11-24,2025-12-01,2025-12-01,1,Personal work,Approved,10,9,2025-11-25,Manager approved
+LR0468,EMP021,Isha Bose,Human Resources,Bengaluru,Earned Leave,2025-11-27,2025-12-02,2025-12-03,2,Family visit,Approved,15,13,2025-11-29,Manager approved
+LR0469,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2025-11-18,2025-12-02,2025-12-03,2,Family event,Approved,8,6,2025-11-18,Manager approved
+LR0470,EMP072,Rohan Sen,Customer Support,Bengaluru,Sick Leave,2025-12-02,2025-12-04,2025-12-04,1,Medical appointment,Approved,8,7,2025-12-02,Manager approved
+LR0471,EMP035,Kavya Patel,Customer Support,Hyderabad,Casual Leave,2025-12-01,2025-12-04,2025-12-05,2,Family event,Approved,8,6,2025-12-03,Manager approved
+LR0472,EMP026,Sneha Singh,Operations,Mumbai,Casual Leave,2025-11-30,2025-12-04,2025-12-05,2,Personal appointment,Approved,9,7,2025-12-02,Manager approved
+LR0473,EMP086,Sneha Bose,Customer Support,Bengaluru,Sick Leave,2025-12-04,2025-12-05,2025-12-08,2,Medical appointment,Approved,10,8,2025-12-05,Manager approved
+LR0474,EMP053,Aditya Sharma,Customer Support,Bengaluru,Sick Leave,2025-12-03,2025-12-05,2025-12-05,1,Illness,Rejected,10,10,2025-12-03,Team coverage unavailable
+LR0475,EMP053,Aditya Sharma,Customer Support,Bengaluru,Sick Leave,2025-12-03,2025-12-05,2025-12-05,1,Medical appointment,Approved,10,9,2025-12-04,Manager approved
+LR0476,EMP027,Nisha Das,Human Resources,Kolkata,Sick Leave,2025-12-05,2025-12-05,2025-12-10,4,Recovery,Approved,5,1,2025-12-07,Manager approved
+LR0477,EMP069,Sai Das,Marketing,Mumbai,Earned Leave,2025-11-30,2025-12-08,2025-12-08,1,Vacation,Approved,14,13,2025-12-02,Manager approved
+LR0478,EMP020,Rohan Bose,IT,Mumbai,Casual Leave,2025-11-30,2025-12-08,2025-12-09,2,Personal work,Approved,12,10,2025-12-02,Manager approved
+LR0479,EMP095,Raj Mehta,Sales,Hyderabad,Casual Leave,2025-11-26,2025-12-08,2025-12-08,1,Personal appointment,Cancelled,9,9,2025-11-26,Withdrawn by employee
+LR0480,EMP083,Meera Roy,Marketing,Mumbai,Sick Leave,2025-12-07,2025-12-08,2025-12-10,3,Recovery,Rejected,3,3,2025-12-08,Team coverage unavailable
+LR0481,EMP051,Arjun Das,Customer Support,Hyderabad,Earned Leave,2025-11-28,2025-12-08,2025-12-08,1,Planned break,Rejected,12,12,2025-11-28,Team coverage unavailable
+LR0482,EMP014,Priya Das,Finance,Mumbai,Casual Leave,2025-11-30,2025-12-10,2025-12-16,5,Family event,Approved,11,6,2025-12-02,Manager approved
+LR0483,EMP004,Kavya Bose,Data Analytics,Mumbai,Earned Leave,2025-12-02,2025-12-10,2025-12-10,1,Family visit,Approved,12,11,2025-12-04,Manager approved
+LR0484,EMP002,Aditya Mehta,Finance,Hyderabad,Casual Leave,2025-12-07,2025-12-10,2025-12-11,2,Family event,Rejected,8,8,2025-12-09,Team coverage unavailable
+LR0485,EMP078,Aarav Bose,Operations,Kolkata,Earned Leave,2025-11-28,2025-12-12,2025-12-15,2,Planned break,Approved,15,13,2025-11-30,Manager approved
+LR0486,EMP057,Sai Bose,Customer Support,Bengaluru,Casual Leave,2025-12-12,2025-12-15,2025-12-15,1,Personal work,Approved,10,9,2025-12-13,Manager approved
+LR0487,EMP038,Arjun Bose,Data Analytics,Mumbai,Earned Leave,2025-12-07,2025-12-15,2025-12-16,2,Vacation,Approved,13,11,2025-12-08,Manager approved
+LR0488,EMP040,Aman Singh,Marketing,Kolkata,Casual Leave,2025-12-12,2025-12-15,2025-12-15,1,Family event,Approved,12,11,2025-12-14,Manager approved
+LR0489,EMP050,Meera Rao,Marketing,Mumbai,Earned Leave,2025-12-04,2025-12-15,2025-12-16,2,Planned break,Rejected,15,15,2025-12-06,Team coverage unavailable
+LR0490,EMP086,Sneha Bose,Customer Support,Bengaluru,Sick Leave,2025-12-14,2025-12-15,2025-12-16,2,Illness,Approved,8,6,2025-12-15,Manager approved
+LR0491,EMP028,Ananya Rao,Operations,Bengaluru,Earned Leave,2025-12-02,2025-12-16,2025-12-17,2,Planned break,Rejected,14,14,2025-12-02,Team coverage unavailable
+LR0492,EMP069,Sai Das,Marketing,Mumbai,Sick Leave,2025-12-16,2025-12-17,2025-12-18,2,Medical appointment,Approved,10,8,2025-12-16,Manager approved
+LR0493,EMP090,Aditi Mehta,IT,Bengaluru,Earned Leave,2025-12-10,2025-12-18,2025-12-24,5,Family visit,Approved,10,5,2025-12-10,Manager approved
+LR0494,EMP007,Rohan Rao,Marketing,Bengaluru,Earned Leave,2025-12-08,2025-12-19,2025-12-22,2,Vacation,Approved,15,13,2025-12-09,Manager approved
+LR0495,EMP029,Rohan Singh,Marketing,Kolkata,Casual Leave,2025-12-16,2025-12-19,2025-12-19,1,Personal appointment,Approved,9,8,2025-12-17,Manager approved
+LR0496,EMP062,Riya Rao,Sales,Mumbai,Casual Leave,2025-12-11,2025-12-22,2025-12-24,3,Family event,Approved,7,4,2025-12-13,Manager approved
+LR0497,EMP086,Sneha Bose,Customer Support,Bengaluru,Sick Leave,2025-12-22,2025-12-22,2025-12-23,2,Medical appointment,Approved,6,4,2025-12-24,Manager approved
+LR0498,EMP094,Meera Das,Finance,Hyderabad,Earned Leave,2025-12-11,2025-12-22,2025-12-22,1,Family visit,Approved,15,14,2025-12-11,Manager approved
+LR0499,EMP062,Riya Rao,Sales,Mumbai,Sick Leave,2025-12-22,2025-12-22,2025-12-23,2,Recovery,Rejected,10,10,2025-12-24,Team coverage unavailable
+LR0500,EMP058,Vivaan Rao,Finance,Hyderabad,Earned Leave,2025-12-19,2025-12-24,2025-12-24,1,Vacation,Approved,13,12,2025-12-20,Manager approved
+LR0501,EMP059,Priya Roy,Marketing,Hyderabad,Casual Leave,2025-12-16,2025-12-25,2025-12-29,3,Personal work,Approved,11,8,2025-12-16,Manager approved
+LR0502,EMP007,Rohan Rao,Marketing,Bengaluru,Casual Leave,2025-12-22,2025-12-25,2025-12-25,1,Personal appointment,Approved,9,8,2025-12-24,Manager approved
+LR0503,EMP014,Priya Das,Finance,Mumbai,Earned Leave,2025-12-13,2025-12-25,2025-12-25,1,Family visit,Pending,13,13,,Awaiting manager review
+LR0504,EMP009,Kavya Mehta,Operations,Hyderabad,Casual Leave,2025-12-15,2025-12-25,2025-12-25,1,Personal appointment,Pending,10,10,,Awaiting manager review
+LR0505,EMP036,Aman Rao,Marketing,Bengaluru,Sick Leave,2025-12-24,2025-12-26,2025-12-26,1,Recovery,Approved,10,9,2025-12-25,Manager approved
+LR0506,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Sick Leave,2025-12-26,2025-12-26,2025-12-29,2,Medical appointment,Approved,10,8,2025-12-28,Manager approved
+LR0507,EMP057,Sai Bose,Customer Support,Bengaluru,Sick Leave,2025-12-26,2025-12-26,2025-12-29,2,Illness,Approved,6,4,2025-12-27,Manager approved
+LR0508,EMP014,Priya Das,Finance,Mumbai,Sick Leave,2025-12-28,2025-12-29,2025-12-31,3,Medical appointment,Approved,7,4,2025-12-30,Manager approved
+LR0509,EMP008,Arjun Patel,Customer Support,Mumbai,Sick Leave,2025-12-29,2025-12-29,2025-12-29,1,Illness,Approved,9,8,2025-12-30,Manager approved
+LR0510,EMP075,Diya Bose,IT,Hyderabad,Casual Leave,2025-12-25,2025-12-29,2025-12-29,1,Personal work,Approved,10,9,2025-12-27,Manager approved
+LR0511,EMP094,Meera Das,Finance,Hyderabad,Casual Leave,2025-12-18,2025-12-29,2025-12-30,2,Personal work,Approved,12,10,2025-12-19,Manager approved
+LR0512,EMP090,Aditi Mehta,IT,Bengaluru,Earned Leave,2025-12-18,2025-12-29,2025-12-30,2,Vacation,Approved,5,3,2025-12-20,Manager approved
+LR0513,EMP028,Ananya Rao,Operations,Bengaluru,Sick Leave,2025-12-29,2025-12-30,2025-12-30,1,Illness,Approved,10,9,2025-12-29,Manager approved
+LR0514,EMP006,Rahul Roy,Sales,Hyderabad,Casual Leave,2025-12-26,2026-01-02,2026-01-02,1,Family event,Approved,12,11,2025-12-28,Manager approved
+LR0515,EMP002,Aditya Mehta,Finance,Hyderabad,Sick Leave,2026-01-01,2026-01-02,2026-01-02,1,Illness,Approved,10,9,2026-01-02,Manager approved
+LR0516,EMP086,Sneha Bose,Customer Support,Bengaluru,Earned Leave,2025-12-20,2026-01-02,2026-01-06,3,Family visit,Approved,15,12,2025-12-20,Manager approved
+LR0517,EMP057,Sai Bose,Customer Support,Bengaluru,Sick Leave,2026-01-05,2026-01-05,2026-01-05,1,Illness,Approved,10,9,2026-01-07,Manager approved
+LR0518,EMP002,Aditya Mehta,Finance,Hyderabad,Earned Leave,2025-12-24,2026-01-05,2026-01-05,1,Planned break,Pending,15,15,,Awaiting manager review
+LR0519,EMP095,Raj Mehta,Sales,Hyderabad,Earned Leave,2025-12-22,2026-01-05,2026-01-05,1,Planned break,Approved,15,14,2025-12-23,Manager approved
+LR0520,EMP100,Aditi Gupta,Human Resources,Bengaluru,Sick Leave,2026-01-04,2026-01-05,2026-01-07,3,Illness,Approved,10,7,2026-01-06,Manager approved
+LR0521,EMP089,Isha Sharma,Sales,Mumbai,Casual Leave,2025-12-24,2026-01-06,2026-01-08,3,Personal appointment,Rejected,12,12,2025-12-25,Team coverage unavailable
+LR0522,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2025-12-25,2026-01-06,2026-01-06,1,Personal work,Approved,12,11,2025-12-26,Manager approved
+LR0523,EMP040,Aman Singh,Marketing,Kolkata,Earned Leave,2026-01-05,2026-01-09,2026-01-13,3,Planned break,Approved,15,12,2026-01-07,Manager approved
+LR0524,EMP072,Rohan Sen,Customer Support,Bengaluru,Casual Leave,2025-12-29,2026-01-12,2026-01-12,1,Family event,Approved,12,11,2025-12-29,Manager approved
+LR0525,EMP013,Aditya Roy,IT,Mumbai,Sick Leave,2026-01-12,2026-01-12,2026-01-16,5,Recovery,Approved,10,5,2026-01-13,Manager approved
+LR0526,EMP064,Aditya Patel,Data Analytics,Kolkata,Earned Leave,2026-01-04,2026-01-12,2026-01-13,2,Planned break,Approved,15,13,2026-01-06,Manager approved
+LR0527,EMP094,Meera Das,Finance,Hyderabad,Sick Leave,2026-01-11,2026-01-12,2026-01-12,1,Medical appointment,Rejected,10,10,2026-01-12,Team coverage unavailable
+LR0528,EMP038,Arjun Bose,Data Analytics,Mumbai,Sick Leave,2026-01-11,2026-01-12,2026-01-12,1,Medical appointment,Approved,10,9,2026-01-11,Manager approved
+LR0529,EMP024,Riya Sen,IT,Bengaluru,Casual Leave,2026-01-04,2026-01-12,2026-01-13,2,Personal appointment,Approved,12,10,2026-01-05,Manager approved
+LR0530,EMP075,Diya Bose,IT,Hyderabad,Sick Leave,2026-01-12,2026-01-13,2026-01-14,2,Illness,Approved,10,8,2026-01-14,Manager approved
+LR0531,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2026-01-09,2026-01-13,2026-01-13,1,Personal work,Approved,12,11,2026-01-09,Manager approved
+LR0532,EMP002,Aditya Mehta,Finance,Hyderabad,Casual Leave,2026-01-05,2026-01-13,2026-01-14,2,Personal appointment,Approved,12,10,2026-01-06,Manager approved
+LR0533,EMP021,Isha Bose,Human Resources,Bengaluru,Casual Leave,2026-01-03,2026-01-14,2026-01-14,1,Personal work,Approved,12,11,2026-01-04,Manager approved
+LR0534,EMP059,Priya Roy,Marketing,Hyderabad,Sick Leave,2026-01-15,2026-01-15,2026-01-16,2,Recovery,Approved,10,8,2026-01-15,Manager approved
+LR0535,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2026-01-05,2026-01-15,2026-01-19,3,Family event,Approved,12,9,2026-01-05,Manager approved
+LR0536,EMP027,Nisha Das,Human Resources,Kolkata,Casual Leave,2026-01-01,2026-01-15,2026-01-15,1,Family event,Approved,12,11,2026-01-03,Manager approved
+LR0537,EMP024,Riya Sen,IT,Bengaluru,Earned Leave,2026-01-07,2026-01-15,2026-01-15,1,Vacation,Approved,15,14,2026-01-07,Manager approved
+LR0538,EMP082,Isha Rao,Finance,Kolkata,Casual Leave,2026-01-03,2026-01-16,2026-01-16,1,Personal work,Approved,12,11,2026-01-05,Manager approved
+LR0539,EMP046,Aman Mehta,Operations,Kolkata,Casual Leave,2026-01-07,2026-01-19,2026-01-19,1,Personal appointment,Rejected,12,12,2026-01-09,Team coverage unavailable
+LR0540,EMP011,Aditi Sen,Finance,Kolkata,Casual Leave,2026-01-07,2026-01-19,2026-01-19,1,Personal work,Approved,12,11,2026-01-07,Manager approved
+LR0541,EMP051,Arjun Das,Customer Support,Hyderabad,Sick Leave,2026-01-18,2026-01-19,2026-01-19,1,Medical appointment,Approved,10,9,2026-01-18,Manager approved
+LR0542,EMP078,Aarav Bose,Operations,Kolkata,Casual Leave,2026-01-07,2026-01-19,2026-01-20,2,Personal work,Approved,12,10,2026-01-08,Manager approved
+LR0543,EMP010,Aditya Singh,IT,Mumbai,Sick Leave,2026-01-18,2026-01-19,2026-01-20,2,Recovery,Approved,10,8,2026-01-18,Manager approved
+LR0544,EMP070,Raj Gupta,Human Resources,Hyderabad,Casual Leave,2026-01-16,2026-01-20,2026-01-21,2,Personal appointment,Approved,12,10,2026-01-18,Manager approved
+LR0545,EMP005,Karan Sharma,Data Analytics,Hyderabad,Earned Leave,2026-01-07,2026-01-20,2026-01-20,1,Vacation,Rejected,15,15,2026-01-09,Team coverage unavailable
+LR0546,EMP039,Kavya Das,Finance,Hyderabad,Casual Leave,2026-01-16,2026-01-21,2026-01-22,2,Family event,Approved,12,10,2026-01-17,Manager approved
+LR0547,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2026-01-10,2026-01-22,2026-01-23,2,Personal appointment,Approved,9,7,2026-01-10,Manager approved
+LR0548,EMP049,Diya Rao,IT,Mumbai,Sick Leave,2026-01-20,2026-01-22,2026-01-22,1,Medical appointment,Pending,10,10,,Awaiting manager review
+LR0549,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2026-01-14,2026-01-26,2026-01-27,2,Personal work,Rejected,12,12,2026-01-15,Team coverage unavailable
+LR0550,EMP080,Aman Das,IT,Kolkata,Casual Leave,2026-01-17,2026-01-26,2026-01-27,2,Family event,Approved,12,10,2026-01-17,Manager approved
+LR0551,EMP070,Raj Gupta,Human Resources,Hyderabad,Earned Leave,2026-01-14,2026-01-26,2026-01-26,1,Planned break,Approved,15,14,2026-01-15,Manager approved
+LR0552,EMP069,Sai Das,Marketing,Mumbai,Earned Leave,2026-01-21,2026-01-26,2026-01-26,1,Vacation,Rejected,15,15,2026-01-22,Team coverage unavailable
+LR0553,EMP003,Aarav Singh,Operations,Hyderabad,Sick Leave,2026-01-25,2026-01-27,2026-01-27,1,Illness,Cancelled,10,10,2026-01-27,Withdrawn by employee
+LR0554,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2026-01-22,2026-02-02,2026-02-02,1,Family event,Rejected,12,12,2026-01-22,Team coverage unavailable
+LR0555,EMP074,Aman Bose,Customer Support,Mumbai,Casual Leave,2026-01-26,2026-02-02,2026-02-04,3,Personal appointment,Pending,12,12,,Awaiting manager review
+LR0556,EMP014,Priya Das,Finance,Mumbai,Sick Leave,2026-02-01,2026-02-02,2026-02-03,2,Medical appointment,Approved,10,8,2026-02-03,Manager approved
+LR0557,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Sick Leave,2026-02-02,2026-02-03,2026-02-04,2,Medical appointment,Approved,10,8,2026-02-03,Manager approved
+LR0558,EMP097,Kavya Sen,Marketing,Bengaluru,Earned Leave,2026-01-26,2026-02-04,2026-02-09,4,Planned break,Approved,15,11,2026-01-26,Manager approved
+LR0559,EMP042,Kavya Roy,Marketing,Hyderabad,Sick Leave,2026-02-04,2026-02-05,2026-02-09,3,Recovery,Approved,10,7,2026-02-05,Manager approved
+LR0560,EMP029,Rohan Singh,Marketing,Kolkata,Earned Leave,2026-02-01,2026-02-09,2026-02-09,1,Vacation,Rejected,15,15,2026-02-02,Team coverage unavailable
+LR0561,EMP021,Isha Bose,Human Resources,Bengaluru,Earned Leave,2026-01-27,2026-02-09,2026-02-10,2,Vacation,Approved,15,13,2026-01-27,Manager approved
+LR0562,EMP036,Aman Rao,Marketing,Bengaluru,Casual Leave,2026-01-27,2026-02-09,2026-02-12,4,Personal work,Approved,12,8,2026-01-28,Manager approved
+LR0563,EMP082,Isha Rao,Finance,Kolkata,Casual Leave,2026-01-27,2026-02-09,2026-02-10,2,Personal appointment,Approved,11,9,2026-01-27,Manager approved
+LR0564,EMP056,Raj Roy,Finance,Kolkata,Casual Leave,2026-02-05,2026-02-10,2026-02-11,2,Family event,Approved,12,10,2026-02-06,Manager approved
+LR0565,EMP046,Aman Mehta,Operations,Kolkata,Sick Leave,2026-02-08,2026-02-10,2026-02-11,2,Medical appointment,Approved,10,8,2026-02-10,Manager approved
+LR0566,EMP005,Karan Sharma,Data Analytics,Hyderabad,Earned Leave,2026-02-05,2026-02-10,2026-02-10,1,Family visit,Approved,15,14,2026-02-07,Manager approved
+LR0567,EMP065,Priya Rao,Human Resources,Kolkata,Sick Leave,2026-02-10,2026-02-11,2026-02-11,1,Illness,Approved,10,9,2026-02-10,Manager approved
+LR0568,EMP075,Diya Bose,IT,Hyderabad,Sick Leave,2026-02-15,2026-02-16,2026-02-19,4,Recovery,Approved,8,4,2026-02-16,Manager approved
+LR0569,EMP055,Karan Patel,Data Analytics,Kolkata,Casual Leave,2026-02-02,2026-02-16,2026-02-17,2,Personal work,Approved,12,10,2026-02-03,Manager approved
+LR0570,EMP042,Kavya Roy,Marketing,Hyderabad,Sick Leave,2026-02-16,2026-02-17,2026-02-18,2,Recovery,Pending,7,7,,Awaiting manager review
+LR0571,EMP090,Aditi Mehta,IT,Bengaluru,Earned Leave,2026-02-09,2026-02-17,2026-02-18,2,Vacation,Approved,15,13,2026-02-11,Manager approved
+LR0572,EMP077,Aman Roy,Human Resources,Kolkata,Sick Leave,2026-02-17,2026-02-18,2026-02-19,2,Illness,Approved,10,8,2026-02-19,Manager approved
+LR0573,EMP055,Karan Patel,Data Analytics,Kolkata,Casual Leave,2026-02-08,2026-02-18,2026-02-19,2,Personal appointment,Cancelled,10,10,2026-02-08,Withdrawn by employee
+LR0574,EMP029,Rohan Singh,Marketing,Kolkata,Sick Leave,2026-02-17,2026-02-19,2026-02-19,1,Medical appointment,Approved,10,9,2026-02-18,Manager approved
+LR0575,EMP050,Meera Rao,Marketing,Mumbai,Sick Leave,2026-02-21,2026-02-23,2026-02-24,2,Recovery,Approved,10,8,2026-02-21,Manager approved
+LR0576,EMP021,Isha Bose,Human Resources,Bengaluru,Sick Leave,2026-02-23,2026-02-23,2026-02-25,3,Recovery,Approved,10,7,2026-02-25,Manager approved
+LR0577,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2026-02-10,2026-02-23,2026-02-23,1,Personal work,Approved,11,10,2026-02-12,Manager approved
+LR0578,EMP041,Nisha Sharma,Operations,Kolkata,Casual Leave,2026-02-11,2026-02-23,2026-02-23,1,Personal appointment,Approved,12,11,2026-02-12,Manager approved
+LR0579,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2026-02-13,2026-02-24,2026-02-25,2,Family event,Approved,12,10,2026-02-14,Manager approved
+LR0580,EMP100,Aditi Gupta,Human Resources,Bengaluru,Casual Leave,2026-02-14,2026-02-25,2026-02-26,2,Personal work,Pending,12,12,,Awaiting manager review
+LR0581,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2026-02-12,2026-02-26,2026-02-27,2,Family event,Approved,12,10,2026-02-13,Manager approved
+LR0582,EMP020,Rohan Bose,IT,Mumbai,Sick Leave,2026-02-25,2026-02-26,2026-02-26,1,Recovery,Approved,10,9,2026-02-27,Manager approved
+LR0583,EMP067,Diya Singh,IT,Mumbai,Sick Leave,2026-02-25,2026-02-27,2026-02-27,1,Recovery,Approved,10,9,2026-02-26,Manager approved
+LR0584,EMP052,Raj Singh,Finance,Kolkata,Sick Leave,2026-03-02,2026-03-02,2026-03-02,1,Recovery,Approved,10,9,2026-03-02,Manager approved
+LR0585,EMP057,Sai Bose,Customer Support,Bengaluru,Sick Leave,2026-02-28,2026-03-02,2026-03-02,1,Medical appointment,Approved,9,8,2026-03-02,Manager approved
+LR0586,EMP022,Priya Gupta,IT,Kolkata,Sick Leave,2026-02-28,2026-03-02,2026-03-02,1,Medical appointment,Approved,10,9,2026-02-28,Manager approved
+LR0587,EMP070,Raj Gupta,Human Resources,Hyderabad,Earned Leave,2026-02-25,2026-03-02,2026-03-03,2,Family visit,Approved,14,12,2026-02-26,Manager approved
+LR0588,EMP015,Ananya Mehta,Customer Support,Mumbai,Casual Leave,2026-02-25,2026-03-02,2026-03-03,2,Family event,Approved,12,10,2026-02-26,Manager approved
+LR0589,EMP094,Meera Das,Finance,Hyderabad,Sick Leave,2026-03-03,2026-03-03,2026-03-03,1,Recovery,Approved,10,9,2026-03-03,Manager approved
+LR0590,EMP082,Isha Rao,Finance,Kolkata,Casual Leave,2026-02-20,2026-03-04,2026-03-04,1,Personal work,Approved,9,8,2026-02-21,Manager approved
+LR0591,EMP086,Sneha Bose,Customer Support,Bengaluru,Sick Leave,2026-03-03,2026-03-04,2026-03-06,3,Medical appointment,Rejected,10,10,2026-03-05,Team coverage unavailable
+LR0592,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2026-02-27,2026-03-05,2026-03-09,3,Personal work,Approved,12,9,2026-02-27,Manager approved
+LR0593,EMP089,Isha Sharma,Sales,Mumbai,Sick Leave,2026-03-04,2026-03-05,2026-03-09,3,Illness,Cancelled,10,10,2026-03-06,Withdrawn by employee
+LR0594,EMP034,Sai Sharma,IT,Bengaluru,Casual Leave,2026-02-28,2026-03-05,2026-03-06,2,Family event,Rejected,12,12,2026-03-01,Team coverage unavailable
+LR0595,EMP070,Raj Gupta,Human Resources,Hyderabad,Sick Leave,2026-03-06,2026-03-06,2026-03-09,2,Recovery,Approved,10,8,2026-03-08,Manager approved
+LR0596,EMP031,Priya Sharma,Finance,Mumbai,Sick Leave,2026-03-06,2026-03-06,2026-03-06,1,Recovery,Approved,10,9,2026-03-07,Manager approved
+LR0597,EMP018,Aditya Sen,Operations,Kolkata,Casual Leave,2026-03-03,2026-03-06,2026-03-10,3,Personal appointment,Approved,12,9,2026-03-03,Manager approved
+LR0598,EMP025,Rohan Sharma,IT,Kolkata,Sick Leave,2026-03-09,2026-03-09,2026-03-09,1,Medical appointment,Approved,10,9,2026-03-10,Manager approved
+LR0599,EMP027,Nisha Das,Human Resources,Kolkata,Casual Leave,2026-02-27,2026-03-09,2026-03-11,3,Personal work,Approved,11,8,2026-02-27,Manager approved
+LR0600,EMP095,Raj Mehta,Sales,Hyderabad,Sick Leave,2026-03-08,2026-03-09,2026-03-10,2,Medical appointment,Approved,10,8,2026-03-09,Manager approved
+LR0601,EMP083,Meera Roy,Marketing,Mumbai,Casual Leave,2026-03-02,2026-03-09,2026-03-11,3,Family event,Approved,12,9,2026-03-02,Manager approved
+LR0602,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Casual Leave,2026-03-02,2026-03-09,2026-03-10,2,Family event,Pending,12,12,,Awaiting manager review
+LR0603,EMP040,Aman Singh,Marketing,Kolkata,Sick Leave,2026-03-08,2026-03-09,2026-03-09,1,Recovery,Approved,10,9,2026-03-10,Manager approved
+LR0604,EMP062,Riya Rao,Sales,Mumbai,Sick Leave,2026-03-09,2026-03-09,2026-03-11,3,Recovery,Approved,10,7,2026-03-11,Manager approved
+LR0605,EMP086,Sneha Bose,Customer Support,Bengaluru,Earned Leave,2026-03-02,2026-03-10,2026-03-11,2,Family visit,Cancelled,12,12,2026-03-04,Withdrawn by employee
+LR0606,EMP011,Aditi Sen,Finance,Kolkata,Casual Leave,2026-02-26,2026-03-11,2026-03-12,2,Family event,Rejected,11,11,2026-02-27,Team coverage unavailable
+LR0607,EMP014,Priya Das,Finance,Mumbai,Casual Leave,2026-03-05,2026-03-12,2026-03-16,3,Family event,Rejected,12,12,2026-03-07,Team coverage unavailable
+LR0608,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2026-03-01,2026-03-13,2026-03-13,1,Personal work,Approved,10,9,2026-03-03,Manager approved
+LR0609,EMP091,Meera Gupta,Data Analytics,Bengaluru,Sick Leave,2026-03-16,2026-03-16,2026-03-16,1,Recovery,Approved,10,9,2026-03-16,Manager approved
+LR0610,EMP030,Diya Gupta,Marketing,Kolkata,Sick Leave,2026-03-14,2026-03-16,2026-03-17,2,Recovery,Approved,10,8,2026-03-14,Manager approved
+LR0611,EMP045,Raj Das,Finance,Kolkata,Casual Leave,2026-03-09,2026-03-17,2026-03-18,2,Personal work,Approved,12,10,2026-03-09,Manager approved
+LR0612,EMP064,Aditya Patel,Data Analytics,Kolkata,Casual Leave,2026-03-13,2026-03-17,2026-03-17,1,Personal appointment,Approved,12,11,2026-03-15,Manager approved
+LR0613,EMP012,Meera Bose,Finance,Hyderabad,Casual Leave,2026-03-15,2026-03-19,2026-03-20,2,Family event,Approved,12,10,2026-03-15,Manager approved
+LR0614,EMP049,Diya Rao,IT,Mumbai,Casual Leave,2026-03-05,2026-03-19,2026-03-20,2,Personal appointment,Approved,12,10,2026-03-05,Manager approved
+LR0615,EMP017,Aarav Rao,Finance,Bengaluru,Sick Leave,2026-03-20,2026-03-20,2026-03-24,3,Illness,Approved,10,7,2026-03-22,Manager approved
+LR0616,EMP041,Nisha Sharma,Operations,Kolkata,Sick Leave,2026-03-21,2026-03-23,2026-03-24,2,Illness,Pending,10,10,,Awaiting manager review
+LR0617,EMP032,Karan Das,Finance,Hyderabad,Sick Leave,2026-03-21,2026-03-23,2026-03-24,2,Recovery,Approved,10,8,2026-03-21,Manager approved
+LR0618,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2026-03-19,2026-03-23,2026-03-27,5,Personal appointment,Rejected,9,9,2026-03-20,Team coverage unavailable
+LR0619,EMP078,Aarav Bose,Operations,Kolkata,Casual Leave,2026-03-10,2026-03-23,2026-03-23,1,Personal work,Approved,10,9,2026-03-12,Manager approved
+LR0620,EMP088,Arjun Gupta,Operations,Hyderabad,Casual Leave,2026-03-18,2026-03-23,2026-03-25,3,Personal work,Pending,12,12,,Awaiting manager review
+LR0621,EMP019,Rohan Patel,Sales,Mumbai,Casual Leave,2026-03-19,2026-03-24,2026-03-27,4,Family event,Approved,12,8,2026-03-21,Manager approved
+LR0622,EMP048,Vivaan Das,Data Analytics,Hyderabad,Earned Leave,2026-03-20,2026-03-24,2026-03-25,2,Family visit,Approved,15,13,2026-03-21,Manager approved
+LR0623,EMP013,Aditya Roy,IT,Mumbai,Casual Leave,2026-03-10,2026-03-24,2026-03-24,1,Family event,Pending,12,12,,Awaiting manager review
+LR0624,EMP021,Isha Bose,Human Resources,Bengaluru,Sick Leave,2026-03-23,2026-03-24,2026-03-27,4,Illness,Approved,7,3,2026-03-24,Manager approved
+LR0625,EMP064,Aditya Patel,Data Analytics,Kolkata,Casual Leave,2026-03-22,2026-03-25,2026-03-25,1,Family event,Approved,11,10,2026-03-22,Manager approved
+LR0626,EMP032,Karan Das,Finance,Hyderabad,Earned Leave,2026-03-18,2026-03-25,2026-03-26,2,Family visit,Cancelled,15,15,2026-03-18,Withdrawn by employee
+LR0627,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2026-03-16,2026-03-26,2026-03-27,2,Personal appointment,Approved,12,10,2026-03-18,Manager approved
+LR0628,EMP012,Meera Bose,Finance,Hyderabad,Earned Leave,2026-03-17,2026-03-26,2026-03-26,1,Family visit,Approved,15,14,2026-03-17,Manager approved
+LR0629,EMP043,Raj Rao,Human Resources,Kolkata,Casual Leave,2026-03-22,2026-03-27,2026-03-31,3,Family event,Approved,12,9,2026-03-22,Manager approved
+LR0630,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2026-03-18,2026-03-30,2026-03-31,2,Family event,Approved,7,5,2026-03-20,Manager approved
+LR0631,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2026-03-23,2026-03-30,2026-03-30,1,Personal appointment,Approved,11,10,2026-03-23,Manager approved
+LR0632,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2026-03-28,2026-03-30,2026-04-03,5,Medical appointment,Approved,10,5,2026-03-28,Manager approved
+LR0633,EMP021,Isha Bose,Human Resources,Bengaluru,Sick Leave,2026-03-29,2026-03-30,2026-04-03,5,Illness,Rejected,3,3,2026-03-31,Insufficient leave balance
+LR0634,EMP039,Kavya Das,Finance,Hyderabad,Sick Leave,2026-03-28,2026-03-30,2026-03-30,1,Illness,Approved,10,9,2026-03-30,Manager approved
+LR0635,EMP053,Aditya Sharma,Customer Support,Bengaluru,Casual Leave,2026-03-21,2026-03-30,2026-03-30,1,Personal work,Approved,12,11,2026-03-22,Manager approved
+LR0636,EMP013,Aditya Roy,IT,Mumbai,Casual Leave,2026-03-22,2026-03-31,2026-03-31,1,Personal work,Approved,12,11,2026-03-24,Manager approved
+LR0637,EMP031,Priya Sharma,Finance,Mumbai,Sick Leave,2026-03-30,2026-03-31,2026-04-02,3,Medical appointment,Approved,9,6,2026-04-01,Manager approved
+LR0638,EMP083,Meera Roy,Marketing,Mumbai,Earned Leave,2026-03-27,2026-03-31,2026-03-31,1,Vacation,Approved,15,14,2026-03-28,Manager approved
+LR0639,EMP057,Sai Bose,Customer Support,Bengaluru,Earned Leave,2026-03-18,2026-04-01,2026-04-03,3,Family visit,Rejected,15,15,2026-03-18,Team coverage unavailable
+LR0640,EMP029,Rohan Singh,Marketing,Kolkata,Casual Leave,2026-03-21,2026-04-02,2026-04-03,2,Family event,Approved,12,10,2026-03-22,Manager approved
+LR0641,EMP061,Karan Gupta,Customer Support,Hyderabad,Casual Leave,2026-03-24,2026-04-06,2026-04-06,1,Personal appointment,Approved,12,11,2026-03-26,Manager approved
+LR0642,EMP063,Kavya Sharma,Marketing,Kolkata,Sick Leave,2026-04-04,2026-04-06,2026-04-06,1,Recovery,Approved,10,9,2026-04-05,Manager approved
+LR0643,EMP061,Karan Gupta,Customer Support,Hyderabad,Sick Leave,2026-04-06,2026-04-06,2026-04-07,2,Medical appointment,Rejected,10,10,2026-04-08,Team coverage unavailable
+LR0644,EMP075,Diya Bose,IT,Hyderabad,Sick Leave,2026-04-06,2026-04-06,2026-04-08,3,Illness,Approved,4,1,2026-04-07,Manager approved
+LR0645,EMP010,Aditya Singh,IT,Mumbai,Sick Leave,2026-04-04,2026-04-06,2026-04-07,2,Recovery,Approved,8,6,2026-04-05,Manager approved
+LR0646,EMP026,Sneha Singh,Operations,Mumbai,Sick Leave,2026-04-06,2026-04-06,2026-04-06,1,Medical appointment,Approved,10,9,2026-04-07,Manager approved
+LR0647,EMP005,Karan Sharma,Data Analytics,Hyderabad,Casual Leave,2026-04-02,2026-04-06,2026-04-08,3,Family event,Pending,12,12,,Awaiting manager review
+LR0648,EMP097,Kavya Sen,Marketing,Bengaluru,Casual Leave,2026-03-23,2026-04-06,2026-04-10,5,Personal appointment,Approved,12,7,2026-03-23,Manager approved
+LR0649,EMP074,Aman Bose,Customer Support,Mumbai,Casual Leave,2026-04-03,2026-04-06,2026-04-07,2,Personal work,Approved,12,10,2026-04-03,Manager approved
+LR0650,EMP014,Priya Das,Finance,Mumbai,Sick Leave,2026-04-07,2026-04-08,2026-04-13,4,Recovery,Approved,8,4,2026-04-09,Manager approved
+LR0651,EMP093,Isha Gupta,Data Analytics,Kolkata,Casual Leave,2026-04-02,2026-04-09,2026-04-09,1,Family event,Approved,12,11,2026-04-02,Manager approved
+LR0652,EMP038,Arjun Bose,Data Analytics,Mumbai,Earned Leave,2026-04-06,2026-04-09,2026-04-09,1,Family visit,Approved,15,14,2026-04-08,Manager approved
+LR0653,EMP046,Aman Mehta,Operations,Kolkata,Casual Leave,2026-04-06,2026-04-09,2026-04-13,3,Personal appointment,Approved,12,9,2026-04-08,Manager approved
+LR0654,EMP038,Arjun Bose,Data Analytics,Mumbai,Sick Leave,2026-04-08,2026-04-10,2026-04-10,1,Recovery,Approved,9,8,2026-04-10,Manager approved
+LR0655,EMP039,Kavya Das,Finance,Hyderabad,Casual Leave,2026-04-05,2026-04-10,2026-04-10,1,Personal appointment,Approved,10,9,2026-04-05,Manager approved
+LR0656,EMP016,Aarav Mehta,Sales,Kolkata,Casual Leave,2026-04-10,2026-04-13,2026-04-14,2,Family event,Approved,12,10,2026-04-12,Manager approved
+LR0657,EMP049,Diya Rao,IT,Mumbai,Earned Leave,2026-04-10,2026-04-13,2026-04-15,3,Planned break,Approved,15,12,2026-04-10,Manager approved
+LR0658,EMP016,Aarav Mehta,Sales,Kolkata,Casual Leave,2026-04-07,2026-04-13,2026-04-13,1,Personal appointment,Approved,10,9,2026-04-07,Manager approved
+LR0659,EMP048,Vivaan Das,Data Analytics,Hyderabad,Earned Leave,2026-04-08,2026-04-13,2026-04-13,1,Family visit,Approved,13,12,2026-04-08,Manager approved
+LR0660,EMP009,Kavya Mehta,Operations,Hyderabad,Casual Leave,2026-04-04,2026-04-14,2026-04-14,1,Personal work,Approved,12,11,2026-04-04,Manager approved
+LR0661,EMP082,Isha Rao,Finance,Kolkata,Sick Leave,2026-04-16,2026-04-16,2026-04-16,1,Recovery,Approved,10,9,2026-04-18,Manager approved
+LR0662,EMP052,Raj Singh,Finance,Kolkata,Sick Leave,2026-04-16,2026-04-16,2026-04-22,5,Illness,Approved,9,4,2026-04-17,Manager approved
+LR0663,EMP081,Aditya Das,Finance,Hyderabad,Casual Leave,2026-04-08,2026-04-16,2026-04-21,4,Personal work,Rejected,12,12,2026-04-10,Team coverage unavailable
+LR0664,EMP045,Raj Das,Finance,Kolkata,Casual Leave,2026-04-07,2026-04-16,2026-04-17,2,Personal work,Approved,10,8,2026-04-09,Manager approved
+LR0665,EMP018,Aditya Sen,Operations,Kolkata,Casual Leave,2026-04-09,2026-04-20,2026-04-20,1,Personal appointment,Approved,9,8,2026-04-09,Manager approved
+LR0666,EMP015,Ananya Mehta,Customer Support,Mumbai,Earned Leave,2026-04-08,2026-04-20,2026-04-21,2,Vacation,Approved,15,13,2026-04-08,Manager approved
+LR0667,EMP030,Diya Gupta,Marketing,Kolkata,Sick Leave,2026-04-19,2026-04-20,2026-04-21,2,Medical appointment,Approved,8,6,2026-04-19,Manager approved
+LR0668,EMP057,Sai Bose,Customer Support,Bengaluru,Sick Leave,2026-04-18,2026-04-20,2026-04-22,3,Illness,Approved,8,5,2026-04-19,Manager approved
+LR0669,EMP039,Kavya Das,Finance,Hyderabad,Sick Leave,2026-04-20,2026-04-20,2026-04-21,2,Illness,Pending,9,9,,Awaiting manager review
+LR0670,EMP048,Vivaan Das,Data Analytics,Hyderabad,Earned Leave,2026-04-19,2026-04-24,2026-04-27,2,Planned break,Approved,12,10,2026-04-21,Manager approved
+LR0671,EMP005,Karan Sharma,Data Analytics,Hyderabad,Casual Leave,2026-04-18,2026-04-27,2026-04-29,3,Personal appointment,Approved,12,9,2026-04-19,Manager approved
+LR0672,EMP018,Aditya Sen,Operations,Kolkata,Casual Leave,2026-04-23,2026-04-27,2026-04-27,1,Personal appointment,Approved,8,7,2026-04-23,Manager approved
+LR0673,EMP065,Priya Rao,Human Resources,Kolkata,Casual Leave,2026-04-13,2026-04-27,2026-04-29,3,Family event,Approved,12,9,2026-04-14,Manager approved
+LR0674,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2026-04-25,2026-04-27,2026-04-27,1,Medical appointment,Rejected,5,5,2026-04-27,Team coverage unavailable
+LR0675,EMP098,Aditya Bose,Sales,Hyderabad,Earned Leave,2026-04-23,2026-04-28,2026-04-30,3,Planned break,Approved,15,12,2026-04-24,Manager approved
+LR0676,EMP013,Aditya Roy,IT,Mumbai,Casual Leave,2026-04-17,2026-04-28,2026-04-28,1,Personal appointment,Approved,11,10,2026-04-17,Manager approved
+LR0677,EMP009,Kavya Mehta,Operations,Hyderabad,Casual Leave,2026-04-17,2026-04-29,2026-04-29,1,Personal work,Approved,11,10,2026-04-17,Manager approved
+LR0678,EMP078,Aarav Bose,Operations,Kolkata,Casual Leave,2026-04-16,2026-04-30,2026-04-30,1,Personal appointment,Approved,9,8,2026-04-18,Manager approved
+LR0679,EMP088,Arjun Gupta,Operations,Hyderabad,Casual Leave,2026-04-24,2026-05-01,2026-05-05,3,Personal appointment,Approved,12,9,2026-04-26,Manager approved
+LR0680,EMP043,Raj Rao,Human Resources,Kolkata,Sick Leave,2026-05-01,2026-05-01,2026-05-01,1,Recovery,Approved,10,9,2026-05-01,Manager approved
+LR0681,EMP023,Nisha Rao,Sales,Hyderabad,Sick Leave,2026-04-29,2026-05-01,2026-05-01,1,Recovery,Approved,10,9,2026-05-01,Manager approved
+LR0682,EMP049,Diya Rao,IT,Mumbai,Casual Leave,2026-04-28,2026-05-04,2026-05-04,1,Personal work,Approved,10,9,2026-04-30,Manager approved
+LR0683,EMP061,Karan Gupta,Customer Support,Hyderabad,Sick Leave,2026-05-04,2026-05-04,2026-05-06,3,Illness,Approved,10,7,2026-05-04,Manager approved
+LR0684,EMP018,Aditya Sen,Operations,Kolkata,Casual Leave,2026-04-30,2026-05-05,2026-05-06,2,Family event,Approved,7,5,2026-05-01,Manager approved
+LR0685,EMP068,Raj Sen,Data Analytics,Mumbai,Casual Leave,2026-04-30,2026-05-05,2026-05-08,4,Personal appointment,Approved,12,8,2026-04-30,Manager approved
+LR0686,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Sick Leave,2026-05-04,2026-05-06,2026-05-08,3,Illness,Approved,10,7,2026-05-05,Manager approved
+LR0687,EMP092,Nisha Mehta,Finance,Kolkata,Sick Leave,2026-05-05,2026-05-06,2026-05-08,3,Medical appointment,Approved,10,7,2026-05-05,Manager approved
+LR0688,EMP033,Aarav Das,IT,Mumbai,Casual Leave,2026-05-02,2026-05-06,2026-05-08,3,Personal work,Approved,12,9,2026-05-02,Manager approved
+LR0689,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2026-05-01,2026-05-06,2026-05-06,1,Family event,Rejected,10,10,2026-05-03,Team coverage unavailable
+LR0690,EMP075,Diya Bose,IT,Hyderabad,Casual Leave,2026-05-03,2026-05-07,2026-05-08,2,Personal appointment,Approved,12,10,2026-05-05,Manager approved
+LR0691,EMP083,Meera Roy,Marketing,Mumbai,Earned Leave,2026-04-28,2026-05-08,2026-05-11,2,Family visit,Approved,14,12,2026-04-29,Manager approved
+LR0692,EMP027,Nisha Das,Human Resources,Kolkata,Casual Leave,2026-05-02,2026-05-08,2026-05-08,1,Family event,Approved,8,7,2026-05-02,Manager approved
+LR0693,EMP069,Sai Das,Marketing,Mumbai,Sick Leave,2026-05-11,2026-05-11,2026-05-13,3,Illness,Approved,10,7,2026-05-11,Manager approved
+LR0694,EMP050,Meera Rao,Marketing,Mumbai,Casual Leave,2026-04-27,2026-05-11,2026-05-11,1,Personal appointment,Approved,12,11,2026-04-28,Manager approved
+LR0695,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2026-05-05,2026-05-11,2026-05-11,1,Personal work,Approved,9,8,2026-05-06,Manager approved
+LR0696,EMP004,Kavya Bose,Data Analytics,Mumbai,Casual Leave,2026-05-08,2026-05-11,2026-05-11,1,Personal appointment,Pending,12,12,,Awaiting manager review
+LR0697,EMP067,Diya Singh,IT,Mumbai,Casual Leave,2026-05-05,2026-05-11,2026-05-11,1,Family event,Pending,12,12,,Awaiting manager review
+LR0698,EMP057,Sai Bose,Customer Support,Bengaluru,Casual Leave,2026-05-07,2026-05-12,2026-05-18,5,Personal appointment,Approved,12,7,2026-05-08,Manager approved
+LR0699,EMP070,Raj Gupta,Human Resources,Hyderabad,Casual Leave,2026-04-28,2026-05-12,2026-05-13,2,Family event,Approved,10,8,2026-04-29,Manager approved
+LR0700,EMP076,Sneha Gupta,Sales,Hyderabad,Sick Leave,2026-05-14,2026-05-14,2026-05-14,1,Illness,Approved,10,9,2026-05-16,Manager approved
+LR0701,EMP011,Aditi Sen,Finance,Kolkata,Casual Leave,2026-05-03,2026-05-15,2026-05-21,5,Personal appointment,Approved,11,6,2026-05-03,Manager approved
+LR0702,EMP054,Riya Das,Customer Support,Mumbai,Casual Leave,2026-05-08,2026-05-18,2026-05-21,4,Personal appointment,Approved,12,8,2026-05-09,Manager approved
+LR0703,EMP085,Meera Mehta,Human Resources,Kolkata,Earned Leave,2026-05-12,2026-05-18,2026-05-18,1,Planned break,Pending,15,15,,Awaiting manager review
+LR0704,EMP069,Sai Das,Marketing,Mumbai,Sick Leave,2026-05-18,2026-05-18,2026-05-18,1,Recovery,Rejected,7,7,2026-05-20,Team coverage unavailable
+LR0705,EMP058,Vivaan Rao,Finance,Hyderabad,Casual Leave,2026-05-13,2026-05-18,2026-05-19,2,Personal work,Approved,5,3,2026-05-13,Manager approved
+LR0706,EMP088,Arjun Gupta,Operations,Hyderabad,Casual Leave,2026-05-15,2026-05-19,2026-05-21,3,Personal work,Approved,9,6,2026-05-16,Manager approved
+LR0707,EMP081,Aditya Das,Finance,Hyderabad,Sick Leave,2026-05-21,2026-05-21,2026-05-22,2,Medical appointment,Approved,10,8,2026-05-22,Manager approved
+LR0708,EMP031,Priya Sharma,Finance,Mumbai,Casual Leave,2026-05-18,2026-05-21,2026-05-22,2,Personal work,Approved,12,10,2026-05-18,Manager approved
+LR0709,EMP086,Sneha Bose,Customer Support,Bengaluru,Casual Leave,2026-05-15,2026-05-21,2026-05-21,1,Personal work,Approved,12,11,2026-05-15,Manager approved
+LR0710,EMP050,Meera Rao,Marketing,Mumbai,Casual Leave,2026-05-10,2026-05-22,2026-05-22,1,Personal work,Pending,11,11,,Awaiting manager review
+LR0711,EMP004,Kavya Bose,Data Analytics,Mumbai,Earned Leave,2026-05-19,2026-05-22,2026-05-22,1,Vacation,Approved,15,14,2026-05-19,Manager approved
+LR0712,EMP031,Priya Sharma,Finance,Mumbai,Casual Leave,2026-05-12,2026-05-22,2026-05-22,1,Personal work,Approved,10,9,2026-05-12,Manager approved
+LR0713,EMP053,Aditya Sharma,Customer Support,Bengaluru,Casual Leave,2026-05-16,2026-05-25,2026-05-28,4,Family event,Approved,11,7,2026-05-18,Manager approved
+LR0714,EMP096,Raj Bose,Operations,Kolkata,Sick Leave,2026-05-25,2026-05-25,2026-05-25,1,Illness,Approved,10,9,2026-05-25,Manager approved
+LR0715,EMP021,Isha Bose,Human Resources,Bengaluru,Earned Leave,2026-05-14,2026-05-25,2026-05-26,2,Planned break,Approved,13,11,2026-05-16,Manager approved
+LR0716,EMP010,Aditya Singh,IT,Mumbai,Sick Leave,2026-05-24,2026-05-25,2026-05-25,1,Illness,Pending,6,6,,Awaiting manager review
+LR0717,EMP014,Priya Das,Finance,Mumbai,Casual Leave,2026-05-17,2026-05-25,2026-05-25,1,Personal work,Approved,12,11,2026-05-17,Manager approved
+LR0718,EMP061,Karan Gupta,Customer Support,Hyderabad,Earned Leave,2026-05-22,2026-05-25,2026-05-25,1,Family visit,Approved,15,14,2026-05-22,Manager approved
+LR0719,EMP097,Kavya Sen,Marketing,Bengaluru,Sick Leave,2026-05-24,2026-05-26,2026-05-28,3,Recovery,Approved,10,7,2026-05-26,Manager approved
+LR0720,EMP020,Rohan Bose,IT,Mumbai,Earned Leave,2026-05-14,2026-05-26,2026-05-26,1,Family visit,Approved,15,14,2026-05-15,Manager approved
+LR0721,EMP015,Ananya Mehta,Customer Support,Mumbai,Sick Leave,2026-05-27,2026-05-27,2026-05-27,1,Medical appointment,Pending,10,10,,Awaiting manager review
+LR0722,EMP032,Karan Das,Finance,Hyderabad,Sick Leave,2026-05-27,2026-05-27,2026-06-01,4,Medical appointment,Rejected,8,8,2026-05-29,Team coverage unavailable
+LR0723,EMP011,Aditi Sen,Finance,Kolkata,Sick Leave,2026-05-27,2026-05-28,2026-05-28,1,Illness,Approved,10,9,2026-05-29,Manager approved
+LR0724,EMP051,Arjun Das,Customer Support,Hyderabad,Casual Leave,2026-05-28,2026-06-01,2026-06-01,1,Personal work,Approved,12,11,2026-05-29,Manager approved
+LR0725,EMP052,Raj Singh,Finance,Kolkata,Earned Leave,2026-05-21,2026-06-01,2026-06-03,3,Family visit,Approved,15,12,2026-05-22,Manager approved
+LR0726,EMP042,Kavya Roy,Marketing,Hyderabad,Earned Leave,2026-05-18,2026-06-01,2026-06-01,1,Planned break,Pending,15,15,,Awaiting manager review
+LR0727,EMP051,Arjun Das,Customer Support,Hyderabad,Sick Leave,2026-05-31,2026-06-02,2026-06-02,1,Recovery,Rejected,9,9,2026-05-31,Team coverage unavailable
+LR0728,EMP044,Aditya Gupta,Human Resources,Hyderabad,Casual Leave,2026-05-23,2026-06-04,2026-06-04,1,Personal work,Pending,12,12,,Awaiting manager review
+LR0729,EMP013,Aditya Roy,IT,Mumbai,Sick Leave,2026-06-04,2026-06-04,2026-06-08,3,Recovery,Approved,5,2,2026-06-05,Manager approved
+LR0730,EMP007,Rohan Rao,Marketing,Bengaluru,Casual Leave,2026-06-01,2026-06-04,2026-06-05,2,Family event,Approved,12,10,2026-06-02,Manager approved
+LR0731,EMP068,Raj Sen,Data Analytics,Mumbai,Casual Leave,2026-05-27,2026-06-08,2026-06-10,3,Family event,Approved,8,5,2026-05-27,Manager approved
+LR0732,EMP078,Aarav Bose,Operations,Kolkata,Casual Leave,2026-05-26,2026-06-08,2026-06-08,1,Personal appointment,Approved,8,7,2026-05-28,Manager approved
+LR0733,EMP078,Aarav Bose,Operations,Kolkata,Casual Leave,2026-05-26,2026-06-09,2026-06-10,2,Personal appointment,Approved,7,5,2026-05-27,Manager approved
+LR0734,EMP047,Rahul Rao,Marketing,Bengaluru,Earned Leave,2026-06-04,2026-06-10,2026-06-11,2,Planned break,Approved,15,13,2026-06-05,Manager approved
+LR0735,EMP048,Vivaan Das,Data Analytics,Hyderabad,Sick Leave,2026-06-10,2026-06-12,2026-06-12,1,Recovery,Pending,10,10,,Awaiting manager review
+LR0736,EMP052,Raj Singh,Finance,Kolkata,Sick Leave,2026-06-10,2026-06-12,2026-06-15,2,Recovery,Approved,4,2,2026-06-10,Manager approved
+LR0737,EMP090,Aditi Mehta,IT,Bengaluru,Sick Leave,2026-06-14,2026-06-15,2026-06-16,2,Medical appointment,Approved,10,8,2026-06-16,Manager approved
+LR0738,EMP014,Priya Das,Finance,Mumbai,Earned Leave,2026-06-02,2026-06-15,2026-06-15,1,Vacation,Approved,15,14,2026-06-02,Manager approved
+LR0739,EMP016,Aarav Mehta,Sales,Kolkata,Casual Leave,2026-06-07,2026-06-15,2026-06-15,1,Family event,Approved,9,8,2026-06-09,Manager approved
+LR0740,EMP063,Kavya Sharma,Marketing,Kolkata,Earned Leave,2026-06-04,2026-06-15,2026-06-17,3,Family visit,Rejected,15,15,2026-06-06,Team coverage unavailable
+LR0741,EMP066,Nisha Bose,Finance,Hyderabad,Sick Leave,2026-06-14,2026-06-16,2026-06-17,2,Recovery,Approved,10,8,2026-06-15,Manager approved
+LR0742,EMP029,Rohan Singh,Marketing,Kolkata,Sick Leave,2026-06-15,2026-06-16,2026-06-16,1,Recovery,Approved,9,8,2026-06-17,Manager approved
+LR0743,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2026-06-13,2026-06-17,2026-06-18,2,Family event,Approved,12,10,2026-06-13,Manager approved
+LR0744,EMP085,Meera Mehta,Human Resources,Kolkata,Casual Leave,2026-06-14,2026-06-18,2026-06-18,1,Personal appointment,Approved,12,11,2026-06-15,Manager approved
+LR0745,EMP074,Aman Bose,Customer Support,Mumbai,Casual Leave,2026-06-14,2026-06-18,2026-06-18,1,Family event,Approved,10,9,2026-06-14,Manager approved
+LR0746,EMP087,Sai Mehta,Sales,Hyderabad,Earned Leave,2026-06-04,2026-06-18,2026-06-18,1,Vacation,Approved,15,14,2026-06-04,Manager approved
+LR0747,EMP094,Meera Das,Finance,Hyderabad,Earned Leave,2026-06-08,2026-06-19,2026-06-19,1,Vacation,Cancelled,15,15,2026-06-09,Withdrawn by employee
+LR0748,EMP070,Raj Gupta,Human Resources,Hyderabad,Sick Leave,2026-06-21,2026-06-22,2026-06-25,4,Recovery,Cancelled,8,8,2026-06-21,Withdrawn by employee
+LR0749,EMP034,Sai Sharma,IT,Bengaluru,Earned Leave,2026-06-12,2026-06-22,2026-06-22,1,Family visit,Approved,15,14,2026-06-14,Manager approved
+LR0750,EMP002,Aditya Mehta,Finance,Hyderabad,Casual Leave,2026-06-09,2026-06-22,2026-06-22,1,Personal appointment,Approved,10,9,2026-06-09,Manager approved
+LR0751,EMP011,Aditi Sen,Finance,Kolkata,Casual Leave,2026-06-20,2026-06-23,2026-06-24,2,Personal appointment,Pending,6,6,,Awaiting manager review
+LR0752,EMP088,Arjun Gupta,Operations,Hyderabad,Casual Leave,2026-06-13,2026-06-24,2026-06-25,2,Family event,Approved,6,4,2026-06-15,Manager approved
+LR0753,EMP065,Priya Rao,Human Resources,Kolkata,Casual Leave,2026-06-17,2026-06-25,2026-06-25,1,Family event,Approved,9,8,2026-06-18,Manager approved
+LR0754,EMP013,Aditya Roy,IT,Mumbai,Earned Leave,2026-06-13,2026-06-25,2026-06-25,1,Planned break,Approved,15,14,2026-06-15,Manager approved
+LR0755,EMP047,Rahul Rao,Marketing,Bengaluru,Sick Leave,2026-06-28,2026-06-29,2026-06-29,1,Recovery,Approved,10,9,2026-06-28,Manager approved
+LR0756,EMP072,Rohan Sen,Customer Support,Bengaluru,Casual Leave,2026-06-22,2026-06-29,2026-06-29,1,Family event,Approved,11,10,2026-06-22,Manager approved
+LR0757,EMP080,Aman Das,IT,Kolkata,Casual Leave,2026-06-21,2026-07-01,2026-07-01,1,Family event,Approved,10,9,2026-06-21,Manager approved
+LR0758,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Sick Leave,2026-07-01,2026-07-01,2026-07-01,1,Medical appointment,Approved,7,6,2026-07-01,Manager approved
+LR0759,EMP036,Aman Rao,Marketing,Bengaluru,Earned Leave,2026-06-21,2026-07-03,2026-07-03,1,Planned break,Pending,15,15,,Awaiting manager review
+LR0760,EMP054,Riya Das,Customer Support,Mumbai,Sick Leave,2026-07-01,2026-07-03,2026-07-08,4,Illness,Approved,10,6,2026-07-03,Manager approved
+LR0761,EMP054,Riya Das,Customer Support,Mumbai,Sick Leave,2026-07-04,2026-07-06,2026-07-07,2,Illness,Pending,6,6,,Awaiting manager review
+LR0762,EMP034,Sai Sharma,IT,Bengaluru,Casual Leave,2026-07-01,2026-07-06,2026-07-06,1,Personal appointment,Approved,12,11,2026-07-02,Manager approved
+LR0763,EMP061,Karan Gupta,Customer Support,Hyderabad,Earned Leave,2026-06-24,2026-07-06,2026-07-08,3,Family visit,Approved,14,11,2026-06-25,Manager approved
+LR0764,EMP047,Rahul Rao,Marketing,Bengaluru,Sick Leave,2026-07-06,2026-07-06,2026-07-09,4,Recovery,Approved,9,5,2026-07-06,Manager approved
+LR0765,EMP082,Isha Rao,Finance,Kolkata,Sick Leave,2026-07-04,2026-07-06,2026-07-07,2,Medical appointment,Approved,9,7,2026-07-04,Manager approved
+LR0766,EMP085,Meera Mehta,Human Resources,Kolkata,Casual Leave,2026-06-29,2026-07-07,2026-07-09,3,Personal appointment,Approved,11,8,2026-07-01,Manager approved
+LR0767,EMP030,Diya Gupta,Marketing,Kolkata,Casual Leave,2026-06-30,2026-07-07,2026-07-09,3,Personal appointment,Approved,12,9,2026-07-01,Manager approved
+LR0768,EMP094,Meera Das,Finance,Hyderabad,Casual Leave,2026-06-28,2026-07-08,2026-07-08,1,Family event,Approved,12,11,2026-06-29,Manager approved
+LR0769,EMP030,Diya Gupta,Marketing,Kolkata,Casual Leave,2026-07-04,2026-07-09,2026-07-13,3,Personal work,Approved,9,6,2026-07-06,Manager approved
+LR0770,EMP047,Rahul Rao,Marketing,Bengaluru,Earned Leave,2026-06-29,2026-07-10,2026-07-10,1,Planned break,Approved,13,12,2026-06-30,Manager approved
+LR0771,EMP064,Aditya Patel,Data Analytics,Kolkata,Casual Leave,2026-06-30,2026-07-10,2026-07-13,2,Personal work,Pending,10,10,,Awaiting manager review
+LR0772,EMP051,Arjun Das,Customer Support,Hyderabad,Sick Leave,2026-07-11,2026-07-13,2026-07-13,1,Recovery,Approved,9,8,2026-07-13,Manager approved
+LR0773,EMP024,Riya Sen,IT,Bengaluru,Casual Leave,2026-07-03,2026-07-13,2026-07-13,1,Personal appointment,Approved,10,9,2026-07-05,Manager approved
+LR0774,EMP081,Aditya Das,Finance,Hyderabad,Casual Leave,2026-07-03,2026-07-13,2026-07-16,4,Personal appointment,Pending,12,12,,Awaiting manager review
+LR0775,EMP010,Aditya Singh,IT,Mumbai,Earned Leave,2026-07-02,2026-07-15,2026-07-21,5,Family visit,Approved,15,10,2026-07-02,Manager approved
+LR0776,EMP055,Karan Patel,Data Analytics,Kolkata,Casual Leave,2026-07-07,2026-07-16,2026-07-16,1,Personal appointment,Approved,10,9,2026-07-08,Manager approved
+LR0777,EMP075,Diya Bose,IT,Hyderabad,Casual Leave,2026-07-12,2026-07-20,2026-07-20,1,Personal appointment,Approved,10,9,2026-07-14,Manager approved
+LR0778,EMP055,Karan Patel,Data Analytics,Kolkata,Casual Leave,2026-07-07,2026-07-20,2026-07-21,2,Personal work,Approved,9,7,2026-07-07,Manager approved
+LR0779,EMP023,Nisha Rao,Sales,Hyderabad,Casual Leave,2026-07-13,2026-07-20,2026-07-20,1,Personal appointment,Approved,12,11,2026-07-15,Manager approved
+LR0780,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2026-07-10,2026-07-20,2026-07-20,1,Personal appointment,Approved,12,11,2026-07-12,Manager approved
+LR0781,EMP002,Aditya Mehta,Finance,Hyderabad,Casual Leave,2026-07-11,2026-07-20,2026-07-20,1,Family event,Approved,9,8,2026-07-13,Manager approved
+LR0782,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Sick Leave,2026-07-18,2026-07-20,2026-07-20,1,Illness,Approved,10,9,2026-07-20,Manager approved
+LR0783,EMP017,Aarav Rao,Finance,Bengaluru,Sick Leave,2026-07-19,2026-07-20,2026-07-20,1,Recovery,Approved,7,6,2026-07-20,Manager approved
+LR0784,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2026-07-12,2026-07-20,2026-07-24,5,Personal appointment,Approved,11,6,2026-07-13,Manager approved
+LR0785,EMP031,Priya Sharma,Finance,Mumbai,Casual Leave,2026-07-12,2026-07-20,2026-07-20,1,Family event,Approved,9,8,2026-07-14,Manager approved
+LR0786,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Casual Leave,2026-07-16,2026-07-20,2026-07-21,2,Family event,Approved,12,10,2026-07-18,Manager approved
+LR0787,EMP041,Nisha Sharma,Operations,Kolkata,Sick Leave,2026-07-20,2026-07-21,2026-07-21,1,Medical appointment,Rejected,10,10,2026-07-20,Team coverage unavailable
+LR0788,EMP065,Priya Rao,Human Resources,Kolkata,Casual Leave,2026-07-08,2026-07-22,2026-07-24,3,Family event,Cancelled,8,8,2026-07-10,Withdrawn by employee
+LR0789,EMP023,Nisha Rao,Sales,Hyderabad,Casual Leave,2026-07-14,2026-07-23,2026-07-23,1,Personal work,Approved,11,10,2026-07-16,Manager approved
+LR0790,EMP017,Aarav Rao,Finance,Bengaluru,Casual Leave,2026-07-20,2026-07-24,2026-07-29,4,Family event,Approved,12,8,2026-07-21,Manager approved
+LR0791,EMP058,Vivaan Rao,Finance,Hyderabad,Sick Leave,2026-07-22,2026-07-24,2026-07-24,1,Illness,Cancelled,10,10,2026-07-24,Withdrawn by employee
+LR0792,EMP068,Raj Sen,Data Analytics,Mumbai,Sick Leave,2026-07-26,2026-07-27,2026-07-30,4,Medical appointment,Approved,10,6,2026-07-28,Manager approved
+LR0793,EMP013,Aditya Roy,IT,Mumbai,Sick Leave,2026-07-26,2026-07-27,2026-07-27,1,Recovery,Approved,2,1,2026-07-27,Manager approved
+LR0794,EMP040,Aman Singh,Marketing,Kolkata,Casual Leave,2026-07-13,2026-07-27,2026-07-29,3,Personal appointment,Approved,12,9,2026-07-13,Manager approved
+LR0795,EMP008,Arjun Patel,Customer Support,Mumbai,Earned Leave,2026-07-22,2026-07-27,2026-07-29,3,Family visit,Rejected,15,15,2026-07-24,Team coverage unavailable
+LR0796,EMP011,Aditi Sen,Finance,Kolkata,Earned Leave,2026-07-17,2026-07-27,2026-07-31,5,Family visit,Approved,15,10,2026-07-19,Manager approved
+LR0797,EMP020,Rohan Bose,IT,Mumbai,Earned Leave,2026-07-20,2026-07-27,2026-07-28,2,Planned break,Approved,14,12,2026-07-21,Manager approved
+LR0798,EMP043,Raj Rao,Human Resources,Kolkata,Casual Leave,2026-07-22,2026-07-28,2026-07-29,2,Personal appointment,Approved,9,7,2026-07-22,Manager approved
+LR0799,EMP043,Raj Rao,Human Resources,Kolkata,Sick Leave,2026-07-27,2026-07-28,2026-07-29,2,Recovery,Approved,9,7,2026-07-29,Manager approved
+LR0800,EMP048,Vivaan Das,Data Analytics,Hyderabad,Sick Leave,2026-07-28,2026-07-29,2026-07-30,2,Recovery,Approved,10,8,2026-07-29,Manager approved
+LR0801,EMP035,Kavya Patel,Customer Support,Hyderabad,Sick Leave,2026-07-29,2026-07-30,2026-07-30,1,Recovery,Approved,10,9,2026-07-31,Manager approved
+LR0802,EMP050,Meera Rao,Marketing,Mumbai,Sick Leave,2026-07-30,2026-07-30,2026-07-31,2,Medical appointment,Approved,8,6,2026-07-31,Manager approved
+LR0803,EMP046,Aman Mehta,Operations,Kolkata,Sick Leave,2026-07-30,2026-07-30,2026-07-31,2,Medical appointment,Approved,8,6,2026-08-01,Manager approved
+LR0804,EMP095,Raj Mehta,Sales,Hyderabad,Earned Leave,2026-07-20,2026-07-30,2026-07-31,2,Family visit,Approved,14,12,2026-07-22,Manager approved
+LR0805,EMP020,Rohan Bose,IT,Mumbai,Earned Leave,2026-07-18,2026-07-31,2026-07-31,1,Planned break,Approved,12,11,2026-07-18,Manager approved
+LR0806,EMP068,Raj Sen,Data Analytics,Mumbai,Casual Leave,2026-07-23,2026-07-31,2026-08-03,2,Personal work,Approved,5,3,2026-07-23,Manager approved
+LR0807,EMP053,Aditya Sharma,Customer Support,Bengaluru,Sick Leave,2026-08-02,2026-08-03,2026-08-03,1,Illness,Approved,10,9,2026-08-02,Manager approved
+LR0808,EMP019,Rohan Patel,Sales,Mumbai,Sick Leave,2026-08-02,2026-08-03,2026-08-03,1,Recovery,Approved,10,9,2026-08-02,Manager approved
+LR0809,EMP010,Aditya Singh,IT,Mumbai,Casual Leave,2026-07-26,2026-08-03,2026-08-05,3,Family event,Approved,12,9,2026-07-27,Manager approved
+LR0810,EMP059,Priya Roy,Marketing,Hyderabad,Casual Leave,2026-07-25,2026-08-03,2026-08-04,2,Family event,Approved,12,10,2026-07-25,Manager approved
+LR0811,EMP050,Meera Rao,Marketing,Mumbai,Casual Leave,2026-07-28,2026-08-04,2026-08-04,1,Personal work,Approved,11,10,2026-07-28,Manager approved
+LR0812,EMP089,Isha Sharma,Sales,Mumbai,Sick Leave,2026-08-02,2026-08-04,2026-08-04,1,Recovery,Approved,10,9,2026-08-02,Manager approved
+LR0813,EMP064,Aditya Patel,Data Analytics,Kolkata,Casual Leave,2026-07-31,2026-08-04,2026-08-04,1,Personal appointment,Approved,10,9,2026-08-02,Manager approved
+LR0814,EMP038,Arjun Bose,Data Analytics,Mumbai,Sick Leave,2026-08-04,2026-08-05,2026-08-05,1,Recovery,Pending,8,8,,Awaiting manager review
+LR0815,EMP060,Rohan Mehta,Data Analytics,Hyderabad,Sick Leave,2026-08-06,2026-08-07,2026-08-07,1,Recovery,Approved,6,5,2026-08-08,Manager approved
+LR0816,EMP053,Aditya Sharma,Customer Support,Bengaluru,Earned Leave,2026-07-30,2026-08-07,2026-08-13,5,Planned break,Approved,15,10,2026-07-31,Manager approved
+LR0817,EMP005,Karan Sharma,Data Analytics,Hyderabad,Earned Leave,2026-08-05,2026-08-10,2026-08-10,1,Planned break,Approved,14,13,2026-08-06,Manager approved
+LR0818,EMP090,Aditi Mehta,IT,Bengaluru,Casual Leave,2026-08-02,2026-08-10,2026-08-14,5,Family event,Approved,12,7,2026-08-03,Manager approved
+LR0819,EMP075,Diya Bose,IT,Hyderabad,Earned Leave,2026-08-05,2026-08-10,2026-08-10,1,Vacation,Approved,15,14,2026-08-07,Manager approved
+LR0820,EMP022,Priya Gupta,IT,Kolkata,Casual Leave,2026-08-05,2026-08-11,2026-08-12,2,Personal work,Rejected,12,12,2026-08-07,Team coverage unavailable
+LR0821,EMP046,Aman Mehta,Operations,Kolkata,Casual Leave,2026-07-29,2026-08-12,2026-08-13,2,Personal work,Rejected,9,9,2026-07-31,Team coverage unavailable
+LR0822,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2026-07-29,2026-08-12,2026-08-12,1,Personal appointment,Approved,10,9,2026-07-30,Manager approved
+LR0823,EMP018,Aditya Sen,Operations,Kolkata,Casual Leave,2026-08-02,2026-08-12,2026-08-12,1,Personal appointment,Pending,5,5,,Awaiting manager review
+LR0824,EMP041,Nisha Sharma,Operations,Kolkata,Casual Leave,2026-08-08,2026-08-13,2026-08-13,1,Family event,Pending,11,11,,Awaiting manager review
+LR0825,EMP094,Meera Das,Finance,Hyderabad,Casual Leave,2026-08-05,2026-08-13,2026-08-14,2,Family event,Approved,11,9,2026-08-05,Manager approved
+LR0826,EMP063,Kavya Sharma,Marketing,Kolkata,Sick Leave,2026-08-12,2026-08-13,2026-08-13,1,Recovery,Pending,9,9,,Awaiting manager review
+LR0827,EMP050,Meera Rao,Marketing,Mumbai,Casual Leave,2026-08-03,2026-08-14,2026-08-14,1,Family event,Approved,10,9,2026-08-03,Manager approved
+LR0828,EMP010,Aditya Singh,IT,Mumbai,Sick Leave,2026-08-12,2026-08-14,2026-08-14,1,Recovery,Approved,6,5,2026-08-12,Manager approved
+LR0829,EMP099,Aarav Gupta,Data Analytics,Bengaluru,Sick Leave,2026-08-14,2026-08-14,2026-08-14,1,Recovery,Approved,9,8,2026-08-14,Manager approved
+LR0830,EMP084,Riya Bose,Finance,Hyderabad,Sick Leave,2026-08-15,2026-08-17,2026-08-18,2,Illness,Approved,10,8,2026-08-15,Manager approved
+LR0831,EMP075,Diya Bose,IT,Hyderabad,Sick Leave,2026-08-17,2026-08-17,2026-08-17,1,Medical appointment,Cancelled,1,1,2026-08-19,Withdrawn by employee
+LR0832,EMP009,Kavya Mehta,Operations,Hyderabad,Casual Leave,2026-08-13,2026-08-17,2026-08-19,3,Family event,Approved,10,7,2026-08-14,Manager approved
+LR0833,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2026-08-14,2026-08-17,2026-08-19,3,Personal appointment,Approved,10,7,2026-08-16,Manager approved
+LR0834,EMP023,Nisha Rao,Sales,Hyderabad,Casual Leave,2026-08-06,2026-08-17,2026-08-19,3,Family event,Approved,10,7,2026-08-06,Manager approved
+LR0835,EMP054,Riya Das,Customer Support,Mumbai,Casual Leave,2026-08-14,2026-08-21,2026-08-25,3,Family event,Approved,8,5,2026-08-16,Manager approved
+LR0836,EMP092,Nisha Mehta,Finance,Kolkata,Sick Leave,2026-08-21,2026-08-21,2026-08-25,3,Illness,Approved,7,4,2026-08-23,Manager approved
+LR0837,EMP079,Karan Rao,Human Resources,Mumbai,Casual Leave,2026-08-18,2026-08-24,2026-08-24,1,Personal appointment,Approved,8,7,2026-08-18,Manager approved
+LR0838,EMP046,Aman Mehta,Operations,Kolkata,Earned Leave,2026-08-11,2026-08-24,2026-08-28,5,Vacation,Approved,15,10,2026-08-11,Manager approved
+LR0839,EMP034,Sai Sharma,IT,Bengaluru,Casual Leave,2026-08-10,2026-08-24,2026-08-26,3,Personal work,Pending,11,11,,Awaiting manager review
+LR0840,EMP056,Raj Roy,Finance,Kolkata,Sick Leave,2026-08-23,2026-08-24,2026-08-25,2,Recovery,Approved,10,8,2026-08-25,Manager approved
+LR0841,EMP045,Raj Das,Finance,Kolkata,Casual Leave,2026-08-13,2026-08-25,2026-08-28,4,Personal work,Approved,8,4,2026-08-13,Manager approved
+LR0842,EMP027,Nisha Das,Human Resources,Kolkata,Casual Leave,2026-08-21,2026-08-25,2026-08-27,3,Personal appointment,Rejected,7,7,2026-08-23,Team coverage unavailable
+LR0843,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2026-08-19,2026-08-25,2026-08-25,1,Family event,Approved,10,9,2026-08-19,Manager approved
+LR0844,EMP087,Sai Mehta,Sales,Hyderabad,Sick Leave,2026-08-24,2026-08-26,2026-08-26,1,Recovery,Approved,10,9,2026-08-24,Manager approved
+LR0845,EMP065,Priya Rao,Human Resources,Kolkata,Casual Leave,2026-08-20,2026-08-26,2026-08-26,1,Personal work,Pending,8,8,,Awaiting manager review
+LR0846,EMP036,Aman Rao,Marketing,Bengaluru,Earned Leave,2026-08-17,2026-08-27,2026-08-28,2,Planned break,Approved,15,13,2026-08-17,Manager approved
+LR0847,EMP081,Aditya Das,Finance,Hyderabad,Sick Leave,2026-08-26,2026-08-27,2026-09-01,4,Illness,Approved,8,4,2026-08-26,Manager approved
+LR0848,EMP016,Aarav Mehta,Sales,Kolkata,Sick Leave,2026-08-26,2026-08-27,2026-08-27,1,Medical appointment,Cancelled,10,10,2026-08-26,Withdrawn by employee
+LR0849,EMP085,Meera Mehta,Human Resources,Kolkata,Earned Leave,2026-08-16,2026-08-27,2026-08-27,1,Vacation,Approved,15,14,2026-08-17,Manager approved
+LR0850,EMP065,Priya Rao,Human Resources,Kolkata,Casual Leave,2026-08-24,2026-08-28,2026-08-28,1,Personal work,Approved,8,7,2026-08-24,Manager approved
+LR0851,EMP039,Kavya Das,Finance,Hyderabad,Casual Leave,2026-08-21,2026-08-31,2026-09-02,3,Personal work,Approved,9,6,2026-08-22,Manager approved
+LR0852,EMP026,Sneha Singh,Operations,Mumbai,Earned Leave,2026-08-20,2026-08-31,2026-08-31,1,Vacation,Approved,15,14,2026-08-21,Manager approved
+LR0853,EMP058,Vivaan Rao,Finance,Hyderabad,Sick Leave,2026-08-31,2026-09-01,2026-09-01,1,Medical appointment,Approved,10,9,2026-09-01,Manager approved
+LR0854,EMP079,Karan Rao,Human Resources,Mumbai,Sick Leave,2026-08-30,2026-09-01,2026-09-02,2,Recovery,Approved,10,8,2026-08-31,Manager approved
+LR0855,EMP084,Riya Bose,Finance,Hyderabad,Casual Leave,2026-08-26,2026-09-01,2026-09-01,1,Family event,Approved,12,11,2026-08-27,Manager approved
+LR0856,EMP082,Isha Rao,Finance,Kolkata,Casual Leave,2026-08-26,2026-09-01,2026-09-03,3,Family event,Rejected,8,8,2026-08-28,Team coverage unavailable
+LR0857,EMP044,Aditya Gupta,Human Resources,Hyderabad,Earned Leave,2026-08-24,2026-09-01,2026-09-03,3,Planned break,Approved,15,12,2026-08-25,Manager approved
+LR0858,EMP040,Aman Singh,Marketing,Kolkata,Sick Leave,2026-08-31,2026-09-02,2026-09-03,2,Medical appointment,Approved,9,7,2026-09-02,Manager approved
+LR0859,EMP019,Rohan Patel,Sales,Mumbai,Casual Leave,2026-08-20,2026-09-02,2026-09-07,4,Personal appointment,Approved,8,4,2026-08-20,Manager approved
+LR0860,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Casual Leave,2026-08-25,2026-09-03,2026-09-03,1,Personal work,Approved,12,11,2026-08-25,Manager approved
+LR0861,EMP067,Diya Singh,IT,Mumbai,Sick Leave,2026-09-01,2026-09-03,2026-09-03,1,Illness,Pending,9,9,,Awaiting manager review
+LR0862,EMP082,Isha Rao,Finance,Kolkata,Earned Leave,2026-08-31,2026-09-04,2026-09-04,1,Vacation,Approved,15,14,2026-09-01,Manager approved
+LR0863,EMP088,Arjun Gupta,Operations,Hyderabad,Earned Leave,2026-09-01,2026-09-07,2026-09-09,3,Family visit,Approved,15,12,2026-09-01,Manager approved
+LR0864,EMP025,Rohan Sharma,IT,Kolkata,Sick Leave,2026-09-07,2026-09-07,2026-09-09,3,Recovery,Rejected,9,9,2026-09-08,Team coverage unavailable
+LR0865,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2026-08-31,2026-09-07,2026-09-07,1,Personal work,Approved,10,9,2026-09-02,Manager approved
+LR0866,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2026-09-03,2026-09-10,2026-09-14,3,Personal work,Approved,12,9,2026-09-04,Manager approved
+LR0867,EMP032,Karan Das,Finance,Hyderabad,Sick Leave,2026-09-10,2026-09-11,2026-09-11,1,Recovery,Approved,8,7,2026-09-11,Manager approved
+LR0868,EMP037,Sneha Mehta,Customer Support,Bengaluru,Casual Leave,2026-09-04,2026-09-14,2026-09-14,1,Personal appointment,Approved,9,8,2026-09-05,Manager approved
+LR0869,EMP075,Diya Bose,IT,Hyderabad,Sick Leave,2026-09-14,2026-09-14,2026-09-15,2,Illness,Rejected,1,1,2026-09-15,Insufficient leave balance
+LR0870,EMP026,Sneha Singh,Operations,Mumbai,Casual Leave,2026-09-04,2026-09-14,2026-09-14,1,Personal work,Approved,12,11,2026-09-04,Manager approved
+LR0871,EMP093,Isha Gupta,Data Analytics,Kolkata,Casual Leave,2026-09-12,2026-09-15,2026-09-18,4,Personal appointment,Approved,11,7,2026-09-12,Manager approved
+LR0872,EMP033,Aarav Das,IT,Mumbai,Earned Leave,2026-09-05,2026-09-15,2026-09-15,1,Vacation,Approved,15,14,2026-09-06,Manager approved
+LR0873,EMP004,Kavya Bose,Data Analytics,Mumbai,Earned Leave,2026-09-04,2026-09-16,2026-09-18,3,Vacation,Approved,14,11,2026-09-05,Manager approved
+LR0874,EMP071,Raj Sharma,Customer Support,Kolkata,Sick Leave,2026-09-14,2026-09-16,2026-09-16,1,Illness,Approved,10,9,2026-09-16,Manager approved
+LR0875,EMP045,Raj Das,Finance,Kolkata,Sick Leave,2026-09-15,2026-09-17,2026-09-17,1,Medical appointment,Approved,10,9,2026-09-15,Manager approved
+LR0876,EMP061,Karan Gupta,Customer Support,Hyderabad,Earned Leave,2026-09-11,2026-09-18,2026-09-18,1,Family visit,Approved,11,10,2026-09-13,Manager approved
+LR0877,EMP088,Arjun Gupta,Operations,Hyderabad,Casual Leave,2026-09-11,2026-09-18,2026-09-24,5,Personal work,Rejected,4,4,2026-09-12,Insufficient leave balance
+LR0878,EMP057,Sai Bose,Customer Support,Bengaluru,Earned Leave,2026-09-10,2026-09-21,2026-09-23,3,Vacation,Approved,15,12,2026-09-11,Manager approved
+LR0879,EMP078,Aarav Bose,Operations,Kolkata,Earned Leave,2026-09-17,2026-09-21,2026-09-21,1,Family visit,Approved,15,14,2026-09-18,Manager approved
+LR0880,EMP083,Meera Roy,Marketing,Mumbai,Casual Leave,2026-09-11,2026-09-21,2026-09-25,5,Personal appointment,Approved,9,4,2026-09-11,Manager approved
+LR0881,EMP089,Isha Sharma,Sales,Mumbai,Sick Leave,2026-09-19,2026-09-21,2026-09-21,1,Medical appointment,Approved,9,8,2026-09-21,Manager approved
+LR0882,EMP039,Kavya Das,Finance,Hyderabad,Sick Leave,2026-09-22,2026-09-22,2026-09-23,2,Illness,Approved,9,7,2026-09-23,Manager approved
+LR0883,EMP021,Isha Bose,Human Resources,Bengaluru,Casual Leave,2026-09-11,2026-09-25,2026-09-25,1,Personal appointment,Approved,11,10,2026-09-13,Manager approved
+LR0884,EMP054,Riya Das,Customer Support,Mumbai,Sick Leave,2026-09-23,2026-09-25,2026-09-28,2,Recovery,Approved,6,4,2026-09-25,Manager approved
+LR0885,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2026-09-14,2026-09-25,2026-09-25,1,Family event,Approved,9,8,2026-09-16,Manager approved
+LR0886,EMP053,Aditya Sharma,Customer Support,Bengaluru,Sick Leave,2026-09-28,2026-09-28,2026-10-01,4,Medical appointment,Approved,9,5,2026-09-29,Manager approved
+LR0887,EMP077,Aman Roy,Human Resources,Kolkata,Casual Leave,2026-09-18,2026-09-28,2026-09-29,2,Family event,Approved,12,10,2026-09-20,Manager approved
+LR0888,EMP004,Kavya Bose,Data Analytics,Mumbai,Earned Leave,2026-09-15,2026-09-28,2026-09-29,2,Family visit,Approved,11,9,2026-09-16,Manager approved
+LR0889,EMP019,Rohan Patel,Sales,Mumbai,Sick Leave,2026-09-28,2026-09-28,2026-09-29,2,Illness,Approved,9,7,2026-09-28,Manager approved
+LR0890,EMP072,Rohan Sen,Customer Support,Bengaluru,Sick Leave,2026-09-28,2026-09-29,2026-09-30,2,Recovery,Approved,10,8,2026-09-30,Manager approved
+LR0891,EMP039,Kavya Das,Finance,Hyderabad,Casual Leave,2026-09-27,2026-09-30,2026-09-30,1,Personal work,Approved,6,5,2026-09-28,Manager approved
+LR0892,EMP044,Aditya Gupta,Human Resources,Hyderabad,Sick Leave,2026-09-30,2026-10-01,2026-10-02,2,Medical appointment,Approved,10,8,2026-10-01,Manager approved
+LR0893,EMP002,Aditya Mehta,Finance,Hyderabad,Sick Leave,2026-09-30,2026-10-01,2026-10-05,3,Recovery,Approved,9,6,2026-09-30,Manager approved
+LR0894,EMP069,Sai Das,Marketing,Mumbai,Casual Leave,2026-09-25,2026-10-01,2026-10-07,5,Family event,Approved,12,7,2026-09-27,Manager approved
+LR0895,EMP024,Riya Sen,IT,Bengaluru,Earned Leave,2026-09-28,2026-10-02,2026-10-02,1,Vacation,Pending,14,14,,Awaiting manager review
+LR0896,EMP041,Nisha Sharma,Operations,Kolkata,Sick Leave,2026-10-04,2026-10-05,2026-10-07,3,Illness,Approved,10,7,2026-10-04,Manager approved
+LR0897,EMP013,Aditya Roy,IT,Mumbai,Sick Leave,2026-10-03,2026-10-05,2026-10-05,1,Medical appointment,Approved,1,0,2026-10-05,Manager approved
+LR0898,EMP023,Nisha Rao,Sales,Hyderabad,Sick Leave,2026-10-04,2026-10-05,2026-10-06,2,Medical appointment,Approved,9,7,2026-10-05,Manager approved
+LR0899,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2026-10-05,2026-10-05,2026-10-06,2,Recovery,Approved,5,3,2026-10-05,Manager approved
+LR0900,EMP051,Arjun Das,Customer Support,Hyderabad,Casual Leave,2026-09-27,2026-10-05,2026-10-06,2,Family event,Approved,11,9,2026-09-28,Manager approved
+LR0901,EMP037,Sneha Mehta,Customer Support,Bengaluru,Sick Leave,2026-10-04,2026-10-06,2026-10-08,3,Medical appointment,Approved,10,7,2026-10-04,Manager approved
+LR0902,EMP054,Riya Das,Customer Support,Mumbai,Sick Leave,2026-10-05,2026-10-07,2026-10-08,2,Medical appointment,Approved,4,2,2026-10-06,Manager approved
+LR0903,EMP089,Isha Sharma,Sales,Mumbai,Casual Leave,2026-09-26,2026-10-07,2026-10-08,2,Personal work,Rejected,12,12,2026-09-27,Team coverage unavailable
+LR0904,EMP052,Raj Singh,Finance,Kolkata,Casual Leave,2026-10-02,2026-10-07,2026-10-08,2,Family event,Approved,12,10,2026-10-03,Manager approved
+LR0905,EMP018,Aditya Sen,Operations,Kolkata,Casual Leave,2026-10-02,2026-10-08,2026-10-09,2,Personal appointment,Approved,5,3,2026-10-04,Manager approved
+LR0906,EMP089,Isha Sharma,Sales,Mumbai,Casual Leave,2026-10-02,2026-10-08,2026-10-08,1,Personal appointment,Approved,12,11,2026-10-03,Manager approved
+LR0907,EMP057,Sai Bose,Customer Support,Bengaluru,Casual Leave,2026-09-27,2026-10-09,2026-10-09,1,Personal appointment,Approved,7,6,2026-09-29,Manager approved
+LR0908,EMP007,Rohan Rao,Marketing,Bengaluru,Sick Leave,2026-10-07,2026-10-09,2026-10-09,1,Recovery,Cancelled,10,10,2026-10-09,Withdrawn by employee
+LR0909,EMP088,Arjun Gupta,Operations,Hyderabad,Earned Leave,2026-10-08,2026-10-12,2026-10-13,2,Family visit,Approved,12,10,2026-10-08,Manager approved
+LR0910,EMP085,Meera Mehta,Human Resources,Kolkata,Sick Leave,2026-10-10,2026-10-12,2026-10-12,1,Medical appointment,Rejected,10,10,2026-10-11,Team coverage unavailable
+LR0911,EMP095,Raj Mehta,Sales,Hyderabad,Earned Leave,2026-10-06,2026-10-12,2026-10-12,1,Vacation,Approved,12,11,2026-10-08,Manager approved
+LR0912,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2026-10-05,2026-10-12,2026-10-12,1,Family event,Approved,9,8,2026-10-06,Manager approved
+LR0913,EMP010,Aditya Singh,IT,Mumbai,Sick Leave,2026-10-10,2026-10-12,2026-10-14,3,Illness,Approved,5,2,2026-10-11,Manager approved
+LR0914,EMP041,Nisha Sharma,Operations,Kolkata,Casual Leave,2026-10-03,2026-10-12,2026-10-13,2,Personal work,Approved,11,9,2026-10-04,Manager approved
+LR0915,EMP083,Meera Roy,Marketing,Mumbai,Earned Leave,2026-09-30,2026-10-13,2026-10-13,1,Vacation,Approved,12,11,2026-09-30,Manager approved
+LR0916,EMP006,Rahul Roy,Sales,Hyderabad,Casual Leave,2026-09-30,2026-10-13,2026-10-13,1,Personal appointment,Approved,11,10,2026-10-02,Manager approved
+LR0917,EMP080,Aman Das,IT,Kolkata,Casual Leave,2026-10-05,2026-10-15,2026-10-16,2,Personal work,Approved,9,7,2026-10-06,Manager approved
+LR0918,EMP070,Raj Gupta,Human Resources,Hyderabad,Casual Leave,2026-10-08,2026-10-15,2026-10-15,1,Personal work,Pending,8,8,,Awaiting manager review
+LR0919,EMP090,Aditi Mehta,IT,Bengaluru,Casual Leave,2026-10-04,2026-10-16,2026-10-16,1,Family event,Rejected,7,7,2026-10-06,Team coverage unavailable
+LR0920,EMP080,Aman Das,IT,Kolkata,Sick Leave,2026-10-14,2026-10-16,2026-10-19,2,Recovery,Approved,10,8,2026-10-14,Manager approved
+LR0921,EMP054,Riya Das,Customer Support,Mumbai,Sick Leave,2026-10-18,2026-10-19,2026-10-20,2,Illness,Approved,2,0,2026-10-18,Manager approved
+LR0922,EMP079,Karan Rao,Human Resources,Mumbai,Earned Leave,2026-10-05,2026-10-19,2026-10-21,3,Family visit,Approved,15,12,2026-10-06,Manager approved
+LR0923,EMP018,Aditya Sen,Operations,Kolkata,Earned Leave,2026-10-10,2026-10-19,2026-10-19,1,Vacation,Approved,15,14,2026-10-12,Manager approved
+LR0924,EMP036,Aman Rao,Marketing,Bengaluru,Casual Leave,2026-10-13,2026-10-19,2026-10-19,1,Family event,Rejected,8,8,2026-10-14,Team coverage unavailable
+LR0925,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2026-10-18,2026-10-20,2026-10-21,2,Recovery,Approved,3,1,2026-10-20,Manager approved
+LR0926,EMP044,Aditya Gupta,Human Resources,Hyderabad,Casual Leave,2026-10-15,2026-10-21,2026-10-23,3,Personal appointment,Approved,12,9,2026-10-15,Manager approved
+LR0927,EMP091,Meera Gupta,Data Analytics,Bengaluru,Casual Leave,2026-10-15,2026-10-21,2026-10-23,3,Family event,Approved,9,6,2026-10-16,Manager approved
+LR0928,EMP002,Aditya Mehta,Finance,Hyderabad,Earned Leave,2026-10-11,2026-10-21,2026-10-22,2,Family visit,Approved,15,13,2026-10-12,Manager approved
+LR0929,EMP033,Aarav Das,IT,Mumbai,Casual Leave,2026-10-09,2026-10-22,2026-10-28,5,Personal appointment,Pending,9,9,,Awaiting manager review
+LR0930,EMP045,Raj Das,Finance,Kolkata,Earned Leave,2026-10-18,2026-10-23,2026-10-23,1,Vacation,Approved,15,14,2026-10-19,Manager approved
+LR0931,EMP010,Aditya Singh,IT,Mumbai,Earned Leave,2026-10-16,2026-10-23,2026-10-27,3,Vacation,Approved,10,7,2026-10-18,Manager approved
+LR0932,EMP081,Aditya Das,Finance,Hyderabad,Casual Leave,2026-10-20,2026-10-23,2026-10-26,2,Family event,Cancelled,12,12,2026-10-20,Withdrawn by employee
+LR0933,EMP087,Sai Mehta,Sales,Hyderabad,Casual Leave,2026-10-23,2026-10-26,2026-10-28,3,Personal appointment,Rejected,12,12,2026-10-24,Team coverage unavailable
+LR0934,EMP032,Karan Das,Finance,Hyderabad,Casual Leave,2026-10-14,2026-10-26,2026-10-26,1,Personal appointment,Approved,12,11,2026-10-15,Manager approved
+LR0935,EMP013,Aditya Roy,IT,Mumbai,Casual Leave,2026-10-20,2026-10-28,2026-10-28,1,Personal appointment,Approved,10,9,2026-10-21,Manager approved
+LR0936,EMP084,Riya Bose,Finance,Hyderabad,Sick Leave,2026-10-26,2026-10-28,2026-10-28,1,Illness,Rejected,8,8,2026-10-26,Team coverage unavailable
+LR0937,EMP017,Aarav Rao,Finance,Bengaluru,Earned Leave,2026-10-16,2026-10-28,2026-10-28,1,Vacation,Approved,15,14,2026-10-18,Manager approved
+LR0938,EMP074,Aman Bose,Customer Support,Mumbai,Sick Leave,2026-10-27,2026-10-29,2026-10-29,1,Recovery,Rejected,10,10,2026-10-28,Team coverage unavailable
+LR0939,EMP084,Riya Bose,Finance,Hyderabad,Casual Leave,2026-10-20,2026-10-30,2026-10-30,1,Personal appointment,Pending,11,11,,Awaiting manager review
+LR0940,EMP054,Riya Das,Customer Support,Mumbai,Casual Leave,2026-10-21,2026-11-02,2026-11-03,2,Family event,Approved,5,3,2026-10-22,Manager approved
+LR0941,EMP077,Aman Roy,Human Resources,Kolkata,Sick Leave,2026-10-31,2026-11-02,2026-11-02,1,Recovery,Approved,8,7,2026-11-02,Manager approved
+LR0942,EMP014,Priya Das,Finance,Mumbai,Sick Leave,2026-11-02,2026-11-02,2026-11-02,1,Illness,Pending,4,4,,Awaiting manager review
+LR0943,EMP027,Nisha Das,Human Resources,Kolkata,Sick Leave,2026-11-02,2026-11-02,2026-11-05,4,Illness,Approved,10,6,2026-11-03,Manager approved
+LR0944,EMP098,Aditya Bose,Sales,Hyderabad,Casual Leave,2026-10-24,2026-11-03,2026-11-06,4,Personal work,Approved,6,2,2026-10-24,Manager approved
+LR0945,EMP007,Rohan Rao,Marketing,Bengaluru,Casual Leave,2026-10-24,2026-11-03,2026-11-03,1,Personal work,Approved,10,9,2026-10-24,Manager approved
+LR0946,EMP071,Raj Sharma,Customer Support,Kolkata,Casual Leave,2026-10-26,2026-11-03,2026-11-03,1,Family event,Approved,7,6,2026-10-28,Manager approved
+LR0947,EMP093,Isha Gupta,Data Analytics,Kolkata,Earned Leave,2026-10-29,2026-11-04,2026-11-05,2,Vacation,Cancelled,15,15,2026-10-30,Withdrawn by employee
+LR0948,EMP031,Priya Sharma,Finance,Mumbai,Sick Leave,2026-11-03,2026-11-04,2026-11-06,3,Medical appointment,Approved,6,3,2026-11-03,Manager approved
+LR0949,EMP092,Nisha Mehta,Finance,Kolkata,Casual Leave,2026-10-22,2026-11-04,2026-11-05,2,Personal work,Cancelled,8,8,2026-10-22,Withdrawn by employee
+LR0950,EMP022,Priya Gupta,IT,Kolkata,Earned Leave,2026-10-22,2026-11-05,2026-11-05,1,Vacation,Approved,15,14,2026-10-24,Manager approved
+LR0951,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2026-10-24,2026-11-06,2026-11-06,1,Personal work,Approved,9,8,2026-10-25,Manager approved
+LR0952,EMP006,Rahul Roy,Sales,Hyderabad,Sick Leave,2026-11-05,2026-11-06,2026-11-09,2,Recovery,Approved,10,8,2026-11-06,Manager approved
+LR0953,EMP004,Kavya Bose,Data Analytics,Mumbai,Earned Leave,2026-10-24,2026-11-06,2026-11-06,1,Vacation,Approved,9,8,2026-10-25,Manager approved
+LR0954,EMP013,Aditya Roy,IT,Mumbai,Casual Leave,2026-10-28,2026-11-06,2026-11-06,1,Family event,Approved,9,8,2026-10-29,Manager approved
+LR0955,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2026-11-08,2026-11-09,2026-11-09,1,Illness,Approved,1,0,2026-11-09,Manager approved
+LR0956,EMP057,Sai Bose,Customer Support,Bengaluru,Casual Leave,2026-11-03,2026-11-09,2026-11-10,2,Personal appointment,Rejected,6,6,2026-11-04,Team coverage unavailable
+LR0957,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2026-10-27,2026-11-09,2026-11-09,1,Personal work,Approved,10,9,2026-10-28,Manager approved
+LR0958,EMP062,Riya Rao,Sales,Mumbai,Sick Leave,2026-11-09,2026-11-09,2026-11-09,1,Illness,Approved,7,6,2026-11-10,Manager approved
+LR0959,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Casual Leave,2026-10-31,2026-11-10,2026-11-11,2,Family event,Approved,11,9,2026-11-02,Manager approved
+LR0960,EMP056,Raj Roy,Finance,Kolkata,Earned Leave,2026-11-01,2026-11-10,2026-11-10,1,Vacation,Pending,15,15,,Awaiting manager review
+LR0961,EMP013,Aditya Roy,IT,Mumbai,Sick Leave,2026-11-10,2026-11-10,2026-11-11,2,Recovery,Rejected,0,0,2026-11-11,Insufficient leave balance
+LR0962,EMP048,Vivaan Das,Data Analytics,Hyderabad,Earned Leave,2026-11-01,2026-11-12,2026-11-12,1,Family visit,Approved,10,9,2026-11-03,Manager approved
+LR0963,EMP041,Nisha Sharma,Operations,Kolkata,Casual Leave,2026-10-30,2026-11-13,2026-11-18,4,Personal work,Rejected,9,9,2026-10-31,Team coverage unavailable
+LR0964,EMP008,Arjun Patel,Customer Support,Mumbai,Casual Leave,2026-11-06,2026-11-16,2026-11-16,1,Personal appointment,Approved,12,11,2026-11-08,Manager approved
+LR0965,EMP010,Aditya Singh,IT,Mumbai,Casual Leave,2026-11-03,2026-11-16,2026-11-16,1,Family event,Approved,9,8,2026-11-05,Manager approved
+LR0966,EMP040,Aman Singh,Marketing,Kolkata,Sick Leave,2026-11-16,2026-11-16,2026-11-17,2,Illness,Approved,7,5,2026-11-18,Manager approved
+LR0967,EMP090,Aditi Mehta,IT,Bengaluru,Casual Leave,2026-11-09,2026-11-16,2026-11-17,2,Personal appointment,Approved,7,5,2026-11-09,Manager approved
+LR0968,EMP053,Aditya Sharma,Customer Support,Bengaluru,Earned Leave,2026-11-12,2026-11-17,2026-11-19,3,Planned break,Approved,10,7,2026-11-14,Manager approved
+LR0969,EMP061,Karan Gupta,Customer Support,Hyderabad,Casual Leave,2026-11-12,2026-11-17,2026-11-20,4,Personal work,Rejected,11,11,2026-11-13,Team coverage unavailable
+LR0970,EMP088,Arjun Gupta,Operations,Hyderabad,Casual Leave,2026-11-10,2026-11-18,2026-11-18,1,Personal work,Approved,4,3,2026-11-10,Manager approved
+LR0971,EMP042,Kavya Roy,Marketing,Hyderabad,Casual Leave,2026-11-11,2026-11-18,2026-11-18,1,Personal work,Approved,9,8,2026-11-12,Manager approved
+LR0972,EMP017,Aarav Rao,Finance,Bengaluru,Sick Leave,2026-11-17,2026-11-18,2026-11-23,4,Medical appointment,Approved,6,2,2026-11-18,Manager approved
+LR0973,EMP034,Sai Sharma,IT,Bengaluru,Earned Leave,2026-11-13,2026-11-18,2026-11-19,2,Family visit,Approved,14,12,2026-11-15,Manager approved
+LR0974,EMP012,Meera Bose,Finance,Hyderabad,Sick Leave,2026-11-18,2026-11-18,2026-11-20,3,Illness,Approved,10,7,2026-11-20,Manager approved
+LR0975,EMP007,Rohan Rao,Marketing,Bengaluru,Casual Leave,2026-11-05,2026-11-18,2026-11-18,1,Personal appointment,Approved,9,8,2026-11-05,Manager approved
+LR0976,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2026-11-18,2026-11-19,2026-11-20,2,Illness,Rejected,0,0,2026-11-19,Insufficient leave balance
+LR0977,EMP061,Karan Gupta,Customer Support,Hyderabad,Casual Leave,2026-11-05,2026-11-19,2026-11-19,1,Personal appointment,Rejected,11,11,2026-11-06,Team coverage unavailable
+LR0978,EMP003,Aarav Singh,Operations,Hyderabad,Earned Leave,2026-11-08,2026-11-20,2026-11-23,2,Family visit,Approved,15,13,2026-11-08,Manager approved
+LR0979,EMP096,Raj Bose,Operations,Kolkata,Casual Leave,2026-11-16,2026-11-20,2026-11-20,1,Personal appointment,Cancelled,12,12,2026-11-18,Withdrawn by employee
+LR0980,EMP057,Sai Bose,Customer Support,Bengaluru,Casual Leave,2026-11-19,2026-11-23,2026-11-24,2,Personal work,Approved,6,4,2026-11-20,Manager approved
+LR0981,EMP030,Diya Gupta,Marketing,Kolkata,Earned Leave,2026-11-13,2026-11-23,2026-11-24,2,Family visit,Rejected,15,15,2026-11-13,Team coverage unavailable
+LR0982,EMP043,Raj Rao,Human Resources,Kolkata,Earned Leave,2026-11-17,2026-11-23,2026-11-23,1,Vacation,Approved,15,14,2026-11-18,Manager approved
+LR0983,EMP087,Sai Mehta,Sales,Hyderabad,Earned Leave,2026-11-16,2026-11-23,2026-11-26,4,Family visit,Approved,14,10,2026-11-16,Manager approved
+LR0984,EMP090,Aditi Mehta,IT,Bengaluru,Casual Leave,2026-11-14,2026-11-23,2026-11-26,4,Personal work,Rejected,5,5,2026-11-14,Team coverage unavailable
+LR0985,EMP053,Aditya Sharma,Customer Support,Bengaluru,Sick Leave,2026-11-22,2026-11-23,2026-11-24,2,Illness,Approved,5,3,2026-11-23,Manager approved
+LR0986,EMP032,Karan Das,Finance,Hyderabad,Casual Leave,2026-11-19,2026-11-24,2026-11-24,1,Personal appointment,Approved,11,10,2026-11-19,Manager approved
+LR0987,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2026-11-17,2026-11-24,2026-11-25,2,Personal appointment,Cancelled,8,8,2026-11-19,Withdrawn by employee
+LR0988,EMP074,Aman Bose,Customer Support,Mumbai,Earned Leave,2026-11-15,2026-11-25,2026-11-25,1,Family visit,Pending,15,15,,Awaiting manager review
+LR0989,EMP037,Sneha Mehta,Customer Support,Bengaluru,Sick Leave,2026-11-23,2026-11-25,2026-11-25,1,Medical appointment,Approved,7,6,2026-11-23,Manager approved
+LR0990,EMP014,Priya Das,Finance,Mumbai,Earned Leave,2026-11-22,2026-11-25,2026-11-30,4,Family visit,Approved,14,10,2026-11-24,Manager approved
+LR0991,EMP074,Aman Bose,Customer Support,Mumbai,Earned Leave,2026-11-16,2026-11-25,2026-11-25,1,Planned break,Approved,15,14,2026-11-17,Manager approved
+LR0992,EMP078,Aarav Bose,Operations,Kolkata,Sick Leave,2026-11-24,2026-11-26,2026-11-26,1,Recovery,Approved,10,9,2026-11-25,Manager approved
+LR0993,EMP073,Rahul Mehta,Data Analytics,Bengaluru,Casual Leave,2026-11-22,2026-11-26,2026-11-27,2,Personal appointment,Approved,9,7,2026-11-22,Manager approved
+LR0994,EMP066,Nisha Bose,Finance,Hyderabad,Casual Leave,2026-11-19,2026-11-27,2026-11-27,1,Family event,Pending,8,8,,Awaiting manager review
+LR0995,EMP012,Meera Bose,Finance,Hyderabad,Earned Leave,2026-11-22,2026-11-30,2026-12-04,5,Planned break,Cancelled,14,14,2026-11-24,Withdrawn by employee
+LR0996,EMP093,Isha Gupta,Data Analytics,Kolkata,Sick Leave,2026-11-28,2026-11-30,2026-12-01,2,Recovery,Rejected,0,0,2026-11-28,Insufficient leave balance
+LR0997,EMP044,Aditya Gupta,Human Resources,Hyderabad,Sick Leave,2026-11-30,2026-11-30,2026-11-30,1,Recovery,Approved,8,7,2026-12-01,Manager approved
+LR0998,EMP084,Riya Bose,Finance,Hyderabad,Sick Leave,2026-11-29,2026-11-30,2026-11-30,1,Recovery,Cancelled,8,8,2026-11-30,Withdrawn by employee
+LR0999,EMP003,Aarav Singh,Operations,Hyderabad,Casual Leave,2026-11-25,2026-11-30,2026-12-03,4,Personal work,Cancelled,8,8,2026-11-25,Withdrawn by employee
+LR1000,EMP016,Aarav Mehta,Sales,Kolkata,Casual Leave,2026-11-18,2026-11-30,2026-11-30,1,Personal appointment,Approved,8,7,2026-11-20,Manager approved
